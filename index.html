@@ -625,14 +625,47 @@ function copyText(text) { navigator.clipboard.writeText(text).then(() => toast('
 
 // --- FITUR BARU: REKAP NILAI DENGAN INPUT MANUAL & NILAI PERSONAL ---
 function initRekap() {
-  document.getElementById('rMapel').innerHTML = '<option value="">-- Pilih Mapel --</option>' + db.mapel.map(m => `<option value="${m.id}">${esc(m.nama)}</option>`).join('');
-  loadRekap();
+  // Isi dropdown Kelas
+  document.getElementById('rKelas').innerHTML = '<option value="">-- Pilih Kelas --</option>' + 
+    db.kelas.map(k => `<option value="${k.id}">${esc(k.nama)} (${esc(k.jurusan)})</option>`).join('');
+  // Reset dropdown Mapel
+  document.getElementById('rMapel').innerHTML = '<option value="">-- Pilih Mapel --</option>';
+  document.getElementById('rekapBox').innerHTML = '<div class="info-box">ℹ️ Pilih Kelas terlebih dahulu.</div>';
 }
+
+function onRekapKelasChange() {
+  const kelasId = document.getElementById('rKelas').value;
+  const selMapel = document.getElementById('rMapel');
+  if (!kelasId) { 
+    selMapel.innerHTML = '<option value="">-- Pilih Mapel --</option>'; 
+    document.getElementById('rekapBox').innerHTML = '<div class="info-box">ℹ️ Pilih Kelas terlebih dahulu.</div>';
+    return; 
+  }
+  // Tampilkan hanya mapel yang diajarkan di kelas yang dipilih
+  const mapelKelas = db.mapel.filter(m => m.kelasIds.includes(kelasId));
+  selMapel.innerHTML = '<option value="">-- Pilih Mapel --</option>' + 
+    mapelKelas.map(m => `<option value="${m.id}">${esc(m.nama)}</option>`).join('');
+  document.getElementById('rekapBox').innerHTML = '<div class="info-box">ℹ️ Pilih Mata Pelajaran untuk melihat rekap.</div>';
+}
+
 function loadRekap() {
-  const mapelId = document.getElementById('rMapel').value, el = document.getElementById('rekapBox');
-  if (!mapelId) { el.innerHTML = ''; return; }
+  const kelasId = document.getElementById('rKelas').value;
+  const mapelId = document.getElementById('rMapel').value;
+  const el = document.getElementById('rekapBox');
+  
+  if (!kelasId || !mapelId) { 
+    el.innerHTML = '<div class="info-box">ℹ️ Lengkapi filter Kelas dan Mapel.</div>'; 
+    return; 
+  }
+  
   const mapel = db.mapel.find(m => m.id === mapelId);
-  const siswaList = db.siswa.filter(s => mapel.kelasIds.includes(s.kelasId));
+  // Filter siswa berdasarkan KELAS yang dipilih
+  const siswaList = db.siswa.filter(s => s.kelasId === kelasId);
+  
+  if (siswaList.length === 0) {
+    el.innerHTML = '<div class="empty"><span class="material-icons">people</span><div>Tidak ada siswa di kelas ini</div></div>';
+    return;
+  }
   
   const rekap = siswaList.map(s => {
     // Nilai Tugas otomatis
@@ -649,7 +682,7 @@ function loadRekap() {
     const finalKuis = manualRecord && manualRecord.kuis !== '' ? parseFloat(manualRecord.kuis) : Math.round(avgKuisOtomatis);
     const personal = manualRecord ? (parseFloat(manualRecord.personal) || 0) : 0;
 
-    // 🆕 Hitung Kehadiran dari data Absen
+    // Hitung Kehadiran dari data Absen
     const absenSiswa = db.absen.filter(a => a.siswaNis === s.nis && a.mapelId === mapelId);
     const H = absenSiswa.filter(a => a.status === 'H').length;
     const S = absenSiswa.filter(a => a.status === 'S').length;
@@ -674,7 +707,20 @@ function loadRekap() {
     };
   });
 
-  el.innerHTML = `<div style="overflow-x:auto"><table>
+  // Statistik ringkas
+  const lulus = rekap.filter(s => s.status === 'LULUS').length;
+  const remed = rekap.filter(s => s.status === 'REMEDI').length;
+  const avgNilai = rekap.length > 0 ? (rekap.reduce((a,b) => a + b.nilaiAkhir, 0) / rekap.length).toFixed(1) : 0;
+  const avgHadir = rekap.length > 0 ? (rekap.reduce((a,b) => a + b.kehadiran, 0) / rekap.length).toFixed(1) : 0;
+
+  el.innerHTML = `
+    <div class="stats-row" style="margin-bottom:15px">
+      <div class="stat-box" style="--c1:var(--green);--c2:#38ef7d"><div class="val">${lulus}</div><div class="lbl">LULUS</div></div>
+      <div class="stat-box" style="--c1:var(--red);--c2:var(--orange)"><div class="val">${remed}</div><div class="lbl">REMEDI</div></div>
+      <div class="stat-box" style="--c1:var(--blue);--c2:var(--purple)"><div class="val">${avgNilai}</div><div class="lbl">RATA NILAI</div></div>
+      <div class="stat-box" style="--c1:var(--yellow);--c2:var(--orange)"><div class="val">${avgHadir}%</div><div class="lbl">RATA HADIR</div></div>
+    </div>
+    <div style="overflow-x:auto"><table>
       <thead><tr>
         <th>Nama</th>
         <th>Nilai Tugas</th>
@@ -701,12 +747,12 @@ function loadRekap() {
           <td style="text-align:center;color:var(--blue);font-weight:700">${s.I}</td>
           <td style="text-align:center;color:var(--red);font-weight:700">${s.A}</td>
           <td style="text-align:center" class="${kelasKehadiran}"><b>${s.kehadiran}%</b></td>
-          <td style="font-weight:800;font-size:14px" id="ra_${s.nis}">${s.nilaiAkhir}</td>
+          <td style="font-weight:800;font-size:14px">${s.nilaiAkhir}</td>
           <td><span class="badge ${s.status==='LULUS'?'badge-success':'badge-danger'}">${s.status}</span></td>
         </tr>
       `}).join('')}</tbody></table></div>`;
 }
-function saveRekapManual() {
+  function saveRekapManual() {
   const mapelId = document.getElementById('rMapel').value;
   if (!mapelId) return toast('Pilih mapel dulu', 'error');
   
