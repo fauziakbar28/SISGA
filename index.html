@@ -786,7 +786,73 @@ async function syncToGitHub(action) {
     toast('Error GitHub: ' + error.message, 'error');
   }
 }
-// --- FUNGSI SISWA (Portal) ---
+// --- FUNGSI PENGATURAN & BACKUP (yang sebelumnya terlewat) ---
+function savePengaturan() { 
+  db.pengaturan.kkm = document.getElementById('setKkm').value; 
+  db.pengaturan.bobotTugas = document.getElementById('setBobotTugas').value; 
+  db.pengaturan.bobotKuis = document.getElementById('setBobotKuis').value; 
+  saveDB(); 
+  toast('Pengaturan tersimpan', 'success'); 
+}
+
+function exportData() { 
+  const data = JSON.stringify(db, null, 2); 
+  const blob = new Blob([data], {type:'application/json'}); 
+  const url = URL.createObjectURL(blob); 
+  const a = document.createElement('a'); 
+  a.href = url; 
+  a.download = 'SISGA-Backup-' + today() + '.json'; 
+  a.click(); 
+  URL.revokeObjectURL(url); 
+  toast('Data berhasil diexport!', 'success'); 
+}
+
+function importData(e) { 
+  const file = e.target.files[0]; 
+  if (!file) return; 
+  const reader = new FileReader(); 
+  reader.onload = ev => { 
+    try { 
+      if (!confirm('Import akan MENIMPA data saat ini. Lanjutkan?')) return; 
+      const imported = JSON.parse(ev.target.result);
+      const savedToken = db.pengaturan.ghToken;
+      const savedUser = db.pengaturan.ghUser;
+      const savedRepo = db.pengaturan.ghRepo;
+      const savedPath = db.pengaturan.ghPath;
+      db = { ...db, ...imported };
+      db.pengaturan.ghToken = savedToken;
+      db.pengaturan.ghUser = savedUser;
+      db.pengaturan.ghRepo = savedRepo;
+      db.pengaturan.ghPath = savedPath;
+      saveDB(); 
+      updateUIProfil(); 
+      toast('Data berhasil diimport!', 'success'); 
+      showPage('g-dash'); 
+    } catch(err) { 
+      toast('File tidak valid!', 'error'); 
+    } 
+  }; 
+  reader.readAsText(file); 
+  e.target.value = '';
+}
+
+function resetData() { 
+  if (!confirm('Yakin hapus SEMUA data?')) return; 
+  if (!confirm('Data tidak bisa dikembalikan! Yakin?')) return; 
+  const savedToken = db.pengaturan.ghToken;
+  const savedUser = db.pengaturan.ghUser;
+  const savedRepo = db.pengaturan.ghRepo;
+  const savedPath = db.pengaturan.ghPath;
+  localStorage.removeItem(DB_KEY); 
+  db = { 
+    kelas:[], siswa:[], mapel:[], tugas:[], nilaiTugas:[], kuis:[], nilaiKuis:[], absen:[], nilaiPersonal:[], nilaiManual:[],
+    pengaturan:{namaInstitusi:'SMKN 2 Dompu', namaGuru:'Guru', kkm:75, bobotTugas:40, bobotKuis:40, ghUser:savedUser, ghRepo:savedRepo, ghPath:savedPath, ghToken:savedToken} 
+  }; 
+  saveDB();
+  updateUIProfil(); 
+  toast('Data berhasil direset!', 'success'); 
+  showPage('g-dash'); 
+}
 // --- FUNGSI SISWA (Portal) ---
 function compressImage(file, callback) {
   const reader = new FileReader();
