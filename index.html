@@ -659,11 +659,43 @@ function loadRekap() {
   }
   
   const mapel = db.mapel.find(m => m.id === mapelId);
+  if (!mapel) {
+    el.innerHTML = '<div class="warning-box">⚠️ Mapel tidak ditemukan!</div>';
+    return;
+  }
+  
   // Filter siswa berdasarkan KELAS yang dipilih
   const siswaList = db.siswa.filter(s => s.kelasId === kelasId);
   
+  // Pesan jika tidak ada siswa
   if (siswaList.length === 0) {
-    el.innerHTML = '<div class="empty"><span class="material-icons">people</span><div>Tidak ada siswa di kelas ini</div></div>';
+    el.innerHTML = `
+      <div class="empty">
+        <span class="material-icons">people_outline</span>
+        <div style="font-weight:700;margin:8px 0">Tidak ada siswa di kelas ini</div>
+        <div style="font-size:11px;color:#64748b">
+          Kelas ID: <b>${kelasId}</b><br>
+          Total siswa di database: <b>${db.siswa.length}</b><br>
+          Siswa di kelas ini: <b>0</b>
+        </div>
+        <div style="margin-top:10px">
+          <button class="btn btn-sm btn-primary" onclick="showPage('g-data')">➕ Tambah Siswa di Data Master</button>
+        </div>
+      </div>`;
+    return;
+  }
+  
+  // Cek apakah mapel diajarkan di kelas ini
+  const mapelMengajarKelasIni = mapel.kelasIds && mapel.kelasIds.includes(kelasId);
+  if (!mapelMengajarKelasIni) {
+    el.innerHTML = `
+      <div class="warning-box">
+        ⚠️ Mapel <b>"${esc(mapel.nama)}"</b> tidak diajarkan di kelas ini!<br>
+        Mapel ini diajarkan di kelas: <b>${(mapel.kelasIds||[]).map(id => {
+          const k = db.kelas.find(x => x.id === id);
+          return k ? esc(k.nama) : id;
+        }).join(', ') || 'tidak ada'}</b>
+      </div>`;
     return;
   }
   
@@ -752,7 +784,7 @@ function loadRekap() {
         </tr>
       `}).join('')}</tbody></table></div>`;
 }
-  function saveRekapManual() {
+function saveRekapManual() {
   const mapelId = document.getElementById('rMapel').value;
   if (!mapelId) return toast('Pilih mapel dulu', 'error');
   
