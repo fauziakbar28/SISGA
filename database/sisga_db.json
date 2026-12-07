@@ -7429,7 +7429,7 @@
   "nilaiPersonal": [],
   "pengaturan": {
     "kkm": "70",
-    "bobotTugas": "70",
+    "bobotTugas": "50",
     "bobotKuis": "30",
     "namaInstitusi": "SMKN 2 Dompu",
     "namaGuru": "Fauzi Akbar",
@@ -7459,9 +7459,9 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "0",
-      "tugas": "",
-      "kuis": "",
-      "personal": "0"
+      "tugas": "80",
+      "kuis": "55",
+      "personal": "20"
     },
     {
       "mapelId": "M01",
