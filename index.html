@@ -763,51 +763,196 @@ async function syncToGitHub(action) {
 }
 
 // --- FUNGSI SISWA (Portal) ---
+// --- FUNGSI SISWA (Portal) ---
+function compressImage(file, callback) {
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const img = new Image();
+    img.onload = function() {
+      const canvas = document.createElement('canvas');
+      const maxWidth = 800, scale = Math.min(1, maxWidth / img.width);
+      canvas.width = img.width * scale; canvas.height = img.height * scale;
+      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+      callback(canvas.toDataURL('image/jpeg', 0.7));
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
 function showSiswaPage() {
   document.getElementById('appContainer').style.display = 'none';
   document.getElementById('siswaContainer').style.display = 'block';
+  document.getElementById('portalSub').textContent = 'Portal Tugas';
   updateUIProfil();
-  if (!currentTugas) { document.getElementById('siswaContent').innerHTML = `<div class="card"><div class="empty"><span class="material-icons">error_outline</span><div>Link tidak valid.</div></div></div>`; return; }
-  
+  if (!currentTugas) { document.getElementById('siswaContent').innerHTML = `<div class="card"><div class="empty"><span class="material-icons">error_outline</span><div>Link tugas tidak valid.</div></div></div>`; return; }
+  const t = currentTugas, isExpired = t.deadline && t.deadline < today();
   document.getElementById('siswaContent').innerHTML = `
     <div class="card"><div class="card-title"><span class="material-icons">assignment</span> Detail Tugas</div>
-      <h2 style="font-size:18px;margin-bottom:8px">${esc(currentTugas.judul)}</h2>
-      <div class="form-group"><label>NIS</label><input class="form-control" id="sNis"></div>
-      <div class="form-group"><label>Nama</label><input class="form-control" id="sNama"></div>
-      <div class="form-group"><label>Upload Jawaban (Foto)</label>
-        <div class="upload-area" onclick="document.getElementById('upFile').click()">
+      <div style="margin-bottom:10px"><span class="badge badge-info">${esc(t.mapelKode||t.mapelNama)}</span></div>
+      <h2 style="font-size:18px;margin-bottom:8px">${esc(t.judul)}</h2>
+      <div style="font-size:12px;color:#64748b;margin-bottom:12px">📅 Deadline: ${esc(t.deadline||'Tidak ada')} ${isExpired?'<span class="badge badge-danger">LEWAT</span>':''}</div>
+      ${t.deskripsi ? `<div style="background:#f8fafc;padding:12px;border-radius:10px;line-height:1.6;font-size:13px;white-space:pre-wrap">${esc(t.deskripsi)}</div>` : ''}
+    </div>
+    ${isExpired ? '<div class="warning-box">⚠️ Deadline sudah lewat. Hubungi guru Anda.</div>' : `
+    <div class="card"><div class="card-title"><span class="material-icons">person</span> Data Siswa</div>
+      <div class="form-group"><label>NIS</label><input class="form-control" id="sNis" placeholder="Masukkan NIS Anda"></div>
+      <div class="form-group"><label>Nama Lengkap</label><input class="form-control" id="sNama" placeholder="Masukkan nama lengkap"></div>
+      <div class="form-group"><label>Kelas</label><input class="form-control" id="sKelas" placeholder="Contoh: X TKJ 1"></div>
+    </div>
+    <div class="card"><div class="card-title"><span class="material-icons">upload_file</span> Upload Jawaban</div>
+      <div class="form-group"><label>Foto Jawaban (Maks 2MB)</label>
+        <div class="upload-area" id="upArea" onclick="document.getElementById('upFile').click()">
           <span class="material-icons" style="font-size:35px;color:#64748b">camera_alt</span>
+          <div style="font-size:12px;color:#64748b;margin-top:5px">Klik untuk ambil/upload foto</div>
           <input type="file" id="upFile" accept="image/*" capture="environment" style="display:none" onchange="previewJawaban(this)">
           <img id="upPreview" class="preview-img" style="display:none">
         </div>
       </div>
-      <button class="btn btn-block btn-success" onclick="submitTugasSiswa()">Kirim Tugas</button>
-    </div>`;
-}
-function previewJawaban(input) {
-  const file = input.files[0]; if (!file) return;
-  const reader = new FileReader();
-  reader.onload = function(e) {
-    currentFoto = e.target.result; // Simplified for demo, ideally compress
-    const p = document.getElementById('upPreview'); p.src = currentFoto; p.style.display = 'block';
-    document.querySelector('.upload-area').classList.add('has-file');
-  };
-  reader.readAsDataURL(file);
-}
-function submitTugasSiswa() {
-  const nis = document.getElementById('sNis').value.trim(), nama = document.getElementById('sNama').value.trim();
-  if (!nis || !nama || !currentFoto) return toast('Lengkapi data dan foto!', 'error');
-  const kode = genKode();
-  // Simpan submission (simulasi)
-  document.getElementById('siswaContent').innerHTML = `<div class="bukti-card"><h2>✅ BERHASIL!</h2><div class="kode-bukti">${kode}</div><p>Screenshot halaman ini dan kirim ke guru Anda.</p><img src="${currentFoto}" style="width:100%;border-radius:10px;margin-top:10px"></div>`;
+      <div class="form-group"><label>Catatan (Opsional)</label><textarea class="form-control" id="sCatatan" placeholder="Catatan untuk guru..." rows="2"></textarea></div>
+      <button class="btn btn-block btn-success" onclick="submitTugasSiswa()"><span class="material-icons">send</span> Kirim Tugas</button>
+    </div>`}`;
 }
 
+function previewJawaban(input) {
+  const file = input.files[0]; if (!file) return;
+  if (file.size > 2000000) { toast('File terlalu besar! Maksimal 2MB', 'error'); input.value = ''; return; }
+  compressImage(file, function(base64) {
+    currentFoto = base64;
+    const p = document.getElementById('upPreview'); p.src = base64; p.style.display = 'block';
+    document.getElementById('upArea').classList.add('has-file');
+  });
+}
+
+function submitTugasSiswa() {
+  const nis = document.getElementById('sNis').value.trim(), nama = document.getElementById('sNama').value.trim(), kelas = document.getElementById('sKelas').value.trim(), catatan = document.getElementById('sCatatan').value.trim();
+  if (!nis || !nama || !kelas) return toast('Lengkapi NIS, Nama, dan Kelas', 'error');
+  if (!currentFoto) return toast('Upload foto jawaban dulu!', 'error');
+  const kodeBukti = genKode(), tglSubmit = now();
+  showBuktiPage({ kodeBukti, nis, nama, kelas, tugasJudul:currentTugas.judul, tglSubmit, catatan, fotoUrl:currentFoto });
+}
+
+function showBuktiPage(sub) {
+  document.getElementById('siswaContent').innerHTML = `
+    <div class="bukti-card">
+      <h2>✅ TUGAS BERHASIL DIKUMPULKAN!</h2>
+      <div class="success-box" style="text-align:center"><b>📸 LANGKAH PENTING:</b><br>Screenshot halaman ini dan kirim ke guru Anda via WhatsApp!</div>
+      <div class="bukti-info"><div class="lbl">Nama Siswa</div><div class="val">${esc(sub.nama)}</div></div>
+      <div class="bukti-info"><div class="lbl">NIS</div><div class="val">${esc(sub.nis)}</div></div>
+      <div class="bukti-info"><div class="lbl">Kelas</div><div class="val">${esc(sub.kelas)}</div></div>
+      <div class="bukti-info"><div class="lbl">Nama Tugas</div><div class="val">${esc(sub.tugasJudul)}</div></div>
+      <div class="bukti-info"><div class="lbl">Waktu Submit</div><div class="val">${esc(sub.tglSubmit)}</div></div>
+      ${sub.catatan ? `<div class="bukti-info"><div class="lbl">Catatan</div><div class="val">${esc(sub.catatan)}</div></div>` : ''}
+      <div style="margin:15px 0"><div class="lbl" style="font-size:11px;color:#64748b;font-weight:600;margin-bottom:5px">KODE BUKTI SUBMISSION</div><div class="kode-bukti">${sub.kodeBukti}</div></div>
+      <div style="margin:15px 0"><div class="lbl" style="font-size:11px;color:#64748b;font-weight:600;margin-bottom:5px">FOTO JAWABAN</div><img src="${sub.fotoUrl}" style="width:100%;border-radius:10px;border:2px solid #e2e8f0"></div>
+      <div class="warning-box" style="margin-top:15px"><b>📱 Instruksi:</b><br>1. Screenshot halaman ini<br>2. Kirim screenshot ke guru via WhatsApp<br>3. Tunggu konfirmasi & nilai dari guru</div>
+      <button class="btn btn-block btn-primary" onclick="window.print()" style="margin-top:10px"><span class="material-icons" style="font-size:14px">print</span> Cetak / Simpan PDF</button>
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
+function showKuisPage() {
+  document.getElementById('appContainer').style.display = 'none';
+  document.getElementById('siswaContainer').style.display = 'block';
+  document.getElementById('portalSub').textContent = 'Portal Kuis';
+  updateUIProfil();
+  if (!currentKuis) { document.getElementById('siswaContent').innerHTML = `<div class="card"><div class="empty"><span class="material-icons">error_outline</span><div>Link kuis tidak valid.</div></div></div>`; return; }
+  const k = currentKuis;
+  document.getElementById('siswaContent').innerHTML = `
+    <div class="card"><div class="card-title"><span class="material-icons">quiz</span> Detail Kuis</div>
+      <div style="margin-bottom:10px"><span class="badge badge-info">${esc(k.mapelKode||k.mapelNama)}</span></div>
+      <h2 style="font-size:18px;margin-bottom:8px">${esc(k.judul)}</h2>
+      <div style="font-size:12px;color:#64748b">⏱️ Durasi: ${esc(k.durasi)} menit • 📝 ${k.soal.length} soal</div>
+    </div>
+    <div class="card"><div class="card-title"><span class="material-icons">person</span> Data Siswa</div>
+      <div class="form-group"><label>NIS</label><input class="form-control" id="kNis" placeholder="Masukkan NIS Anda"></div>
+      <div class="form-group"><label>Nama Lengkap</label><input class="form-control" id="kNama" placeholder="Masukkan nama lengkap"></div>
+      <div class="form-group"><label>Kelas</label><input class="form-control" id="kKelasSiswa" placeholder="Contoh: X TKJ 1"></div>
+    </div>
+    <div class="card"><div class="card-title"><span class="material-icons">help</span> Soal Kuis</div>
+      <div id="daftarSoalKuis">
+        ${k.soal.map((s, i) => {
+          if (s.tipe === 'pg') {
+            return `<div class="soal-item"><div style="font-weight:700;margin-bottom:8px">Soal ${i+1} (PG): ${esc(s.pertanyaan)}</div>
+              ${s.opsi.map((o, j) => `<label style="display:flex;align-items:center;gap:8px;padding:7px;margin:3px 0;cursor:pointer;background:white;border-radius:8px;border:1px solid #e2e8f0"><input type="radio" name="soal_${i}" value="${j}" onchange="pilihJawaban(${i},${j})" style="cursor:pointer"><span><b>${String.fromCharCode(65+j)}.</b> ${esc(o)}</span></label>`).join('')}</div>`;
+          } else {
+            return `<div class="soal-item" style="border-left-color:var(--yellow)"><div style="font-weight:700;margin-bottom:8px">Soal ${i+1} (Esai): ${esc(s.pertanyaan)}</div><textarea class="form-control" id="esai_${i}" placeholder="Tulis jawaban esai Anda di sini..." rows="4"></textarea></div>`;
+          }
+        }).join('')}
+      </div>
+      <button class="btn btn-block btn-success" onclick="submitKuisSiswa()" style="margin-top:10px"><span class="material-icons">send</span> Kirim Jawaban</button>
+    </div>`;
+  jawabanKuis = {}; window.scrollTo(0, 0);
+}
+
+function pilihJawaban(noSoal, indeksOpsi) { jawabanKuis[noSoal] = { tipe:'pg', nilai:indeksOpsi }; }
+
+function submitKuisSiswa() {
+  const nis = document.getElementById('kNis').value.trim(), nama = document.getElementById('kNama').value.trim(), kelas = document.getElementById('kKelasSiswa').value.trim();
+  if (!nis || !nama || !kelas) return toast('Lengkapi NIS, Nama, dan Kelas', 'error');
+  const soalPG = currentKuis.soal.map((s,i) => ({s,i})).filter(x => x.s.tipe === 'pg');
+  for (const {i} of soalPG) { if (jawabanKuis[i] === undefined) return toast(`Jawab semua soal PG! (Soal ${i+1} belum dijawab)`, 'error'); }
+  const soalEsai = currentKuis.soal.map((s,i) => ({s,i})).filter(x => x.s.tipe === 'esai');
+  for (const {i} of soalEsai) {
+    const val = document.getElementById('esai_'+i)?.value.trim();
+    if (!val) return toast(`Jawab semua soal Esai! (Soal ${i+1} belum dijawab)`, 'error');
+    jawabanKuis[i] = { tipe:'esai', nilai:val };
+  }
+  let benarPG = 0;
+  soalPG.forEach(({s,i}) => { if (jawabanKuis[i].nilai === s.kunci) benarPG++; });
+  const totalPG = soalPG.length, nilaiPG = totalPG > 0 ? Math.round((benarPG / totalPG) * 100) : 0;
+  const kodeBukti = genKode(), tglSubmit = now();
+  showBuktiKuis({ kodeBukti, nis, nama, kelas, kuisJudul:currentKuis.judul, tglSubmit, nilaiPG, benarPG, totalPG, totalEsai:soalEsai.length, jawaban: jawabanKuis });
+}
+
+function showBuktiKuis(sub) {
+  const hasEsai = sub.totalEsai > 0;
+  let esaiHtml = '';
+  if (hasEsai && currentKuis && currentKuis.soal && sub.jawaban) {
+    esaiHtml = `<div style="margin-top:15px; border-top:2px dashed #e2e8f0; padding-top:15px;">
+      <div class="lbl" style="font-size:12px; color:#64748b; font-weight:700; margin-bottom:10px;">📝 JAWABAN ESAI ANDA:</div>`;
+    currentKuis.soal.forEach((s, i) => {
+      if (s.tipe === 'esai' && sub.jawaban[i]) {
+        esaiHtml += `<div style="background:#f8fafc; padding:10px; border-radius:8px; margin-bottom:10px; border-left:3px solid var(--yellow);">
+          <div style="font-size:12px; font-weight:700; color:#1e293b; margin-bottom:5px;">Soal ${i+1}: ${esc(s.pertanyaan)}</div>
+          <div style="font-size:12px; color:#475569; line-height:1.5; white-space:pre-wrap; background:white; padding:8px; border-radius:6px; border:1px solid #e2e8f0;">${esc(sub.jawaban[i].nilai)}</div>
+        </div>`;
+      }
+    });
+    esaiHtml += `</div>`;
+  }
+  document.getElementById('siswaContent').innerHTML = `
+    <div class="bukti-card">
+      <h2>✅ KUIS BERHASIL DIKUMPULKAN!</h2>
+      <div class="success-box" style="text-align:center"><b>📸 LANGKAH PENTING:</b><br>Scroll ke bawah dan screenshot <b>seluruh halaman</b> (termasuk jawaban esai) untuk dikirim ke guru!</div>
+      <div class="bukti-info"><div class="lbl">Nama Siswa</div><div class="val">${esc(sub.nama)}</div></div>
+      <div class="bukti-info"><div class="lbl">NIS</div><div class="val">${esc(sub.nis)}</div></div>
+      <div class="bukti-info"><div class="lbl">Kelas</div><div class="val">${esc(sub.kelas)}</div></div>
+      <div class="bukti-info"><div class="lbl">Nama Kuis</div><div class="val">${esc(sub.kuisJudul)}</div></div>
+      <div class="bukti-info"><div class="lbl">Waktu Submit</div><div class="val">${esc(sub.tglSubmit)}</div></div>
+      <div style="margin:15px 0"><div class="lbl" style="font-size:11px;color:#64748b;font-weight:600;margin-bottom:5px">KODE BUKTI SUBMISSION</div><div class="kode-bukti">${sub.kodeBukti}</div></div>
+      <div style="background:linear-gradient(135deg,var(--blue),var(--purple));color:white;padding:20px;border-radius:12px;text-align:center;margin:15px 0">
+        <div style="font-size:12px;opacity:0.9">NILAI PILIHAN GANDA (AUTO)</div>
+        <div style="font-size:48px;font-weight:800;margin:5px 0">${sub.nilaiPG}</div>
+        <div style="font-size:13px">Benar ${sub.benarPG} dari ${sub.totalPG} soal PG</div>
+        ${hasEsai ? `<div style="font-size:11px;opacity:0.8;margin-top:8px; background:rgba(255,255,255,0.2); padding:5px; border-radius:6px;">✍️ Jawaban esai terlampir di bawah, akan dinilai manual oleh guru</div>` : ''}
+      </div>
+      ${esaiHtml}
+      <div class="warning-box" style="margin-top:15px"><b>📱 Instruksi:</b><br>1. <b>Scroll ke bawah</b> agar jawaban esai terlihat.<br>2. Screenshot <b>seluruh halaman</b> ini.<br>3. Kirim screenshot ke guru via WhatsApp.</div>
+      <button class="btn btn-block btn-primary" onclick="window.print()" style="margin-top:10px"><span class="material-icons" style="font-size:14px">print</span> Cetak / Simpan PDF</button>
+    </div>`;
+  window.scrollTo(0, 0);
+}
 // Init
 loadDB(); updateUIProfil();
 const urlParams = new URLSearchParams(window.location.search);
-if (urlParams.get('tugas')) {
-  try { currentTugas = JSON.parse(decodeURIComponent(escape(atob(urlParams.get('tugas'))))); showSiswaPage(); } 
-  catch(e) { document.getElementById('siswaContainer').style.display = 'block'; document.getElementById('appContainer').style.display = 'none'; }
+const tugasEncoded = urlParams.get('tugas'), kuisEncoded = urlParams.get('kuis');
+if (tugasEncoded) {
+  try { currentTugas = JSON.parse(decodeURIComponent(escape(atob(tugasEncoded)))); showSiswaPage(); }
+  catch(e) { document.getElementById('siswaContainer').style.display = 'block'; document.getElementById('appContainer').style.display = 'none'; document.getElementById('siswaContent').innerHTML = `<div class="card"><div class="empty"><span class="material-icons">error_outline</span><div>Link tidak valid.</div></div></div>`; }
+} else if (kuisEncoded) {
+  try { currentKuis = JSON.parse(decodeURIComponent(escape(atob(kuisEncoded)))); showKuisPage(); }
+  catch(e) { document.getElementById('siswaContainer').style.display = 'block'; document.getElementById('appContainer').style.display = 'none'; document.getElementById('siswaContent').innerHTML = `<div class="card"><div class="empty"><span class="material-icons">error_outline</span><div>Link kuis tidak valid.</div></div></div>`; }
 } else { loadDashboard(); }
 </script>
 </body>
