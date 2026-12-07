@@ -1,0 +1,22 @@
+{
+  "kelas": [],
+  "siswa": [],
+  "mapel": [],
+  "tugas": [],
+  "nilaiTugas": [],
+  "kuis": [],
+  "nilaiKuis": [],
+  "absen": [],
+  "nilaiPersonal": [],
+  "pengaturan": {
+    "namaInstitusi": "SMKN 2 Dompu",
+    "namaGuru": "Guru",
+    "kkm": 75,
+    "bobotTugas": 40,
+    "bobotKuis": 40,
+    "ghUser": "",
+    "ghRepo": "",
+    "ghPath": "",
+    "ghToken": ""
+  }
+}
