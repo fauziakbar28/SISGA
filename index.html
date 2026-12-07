@@ -707,8 +707,11 @@ async function syncToGitHub(action) {
 
   if (!user || !repo || !path || !token) return toast('Lengkapi semua pengaturan GitHub!', 'error');
 
-  // Simpan konfigurasi ke DB
-  db.pengaturan.ghUser = user; db.pengaturan.ghRepo = repo; db.pengaturan.ghPath = path; db.pengaturan.ghToken = token;
+  // Simpan konfigurasi ke localStorage (TAPI token tidak ikut ke GitHub)
+  db.pengaturan.ghUser = user; 
+  db.pengaturan.ghRepo = repo; 
+  db.pengaturan.ghPath = path; 
+  db.pengaturan.ghToken = token; // Token tetap di localStorage browser
   saveDB();
 
   const url = `https://api.github.com/repos/${user}/${repo}/contents/${path}`;
@@ -724,12 +727,34 @@ async function syncToGitHub(action) {
       if (!res.ok) throw new Error('File tidak ditemukan atau token salah');
       const data = await res.json();
       const content = JSON.parse(atob(data.content));
-      db = { ...db, ...content }; // Merge data
+      
+      // Restore token dari localStorage (karena di GitHub tidak ada token)
+      const savedToken = db.pengaturan.ghToken;
+      const savedUser = db.pengaturan.ghUser;
+      const savedRepo = db.pengaturan.ghRepo;
+      const savedPath = db.pengaturan.ghPath;
+      
+      db = { ...db, ...content };
+      
+      // Kembalikan token & config yang tadi disimpan di localStorage
+      db.pengaturan.ghToken = savedToken;
+      db.pengaturan.ghUser = savedUser;
+      db.pengaturan.ghRepo = savedRepo;
+      db.pengaturan.ghPath = savedPath;
+      
       saveDB();
       updateUIProfil();
       toast('Data berhasil dimuat dari GitHub!', 'success');
     } else if (action === 'push') {
       toast('Menyimpan data ke GitHub...', '');
+      
+      // 🔒 HAPUS TOKEN dari data yang akan dikirim ke GitHub
+      const dbToSync = JSON.parse(JSON.stringify(db));
+      dbToSync.pengaturan.ghToken = ''; // Kosongkan token sebelum push
+      dbToSync.pengaturan.ghUser = '';  // Opsional: kosongkan juga username
+      dbToSync.pengaturan.ghRepo = '';
+      dbToSync.pengaturan.ghPath = '';
+      
       // Cek apakah file sudah ada untuk mendapatkan SHA
       let sha = null;
       try {
@@ -740,7 +765,7 @@ async function syncToGitHub(action) {
         }
       } catch(e) {}
 
-      const content = btoa(unescape(encodeURIComponent(JSON.stringify(db, null, 2))));
+      const content = btoa(unescape(encodeURIComponent(JSON.stringify(dbToSync, null, 2))));
       const body = { message: `Auto backup SISGA: ${now()}`, content: content };
       if (sha) body.sha = sha;
 
@@ -761,7 +786,6 @@ async function syncToGitHub(action) {
     toast('Error GitHub: ' + error.message, 'error');
   }
 }
-
 // --- FUNGSI SISWA (Portal) ---
 // --- FUNGSI SISWA (Portal) ---
 function compressImage(file, callback) {
