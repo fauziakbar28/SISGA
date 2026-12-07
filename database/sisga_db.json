@@ -1,7 +1,567 @@
 {
-  "kelas": [],
-  "siswa": [],
-  "mapel": [],
+  "kelas": [
+    {
+      "id": "01",
+      "nama": "11 TITEL",
+      "jurusan": "TITEL",
+      "tingkat": "XI"
+    },
+    {
+      "id": "02",
+      "nama": "10 DKV",
+      "jurusan": "DKV",
+      "tingkat": "X"
+    },
+    {
+      "id": "03",
+      "nama": "10 TITEL",
+      "jurusan": "TITEL",
+      "tingkat": "X"
+    },
+    {
+      "id": "04",
+      "nama": "10 TAB",
+      "jurusan": "TAB",
+      "tingkat": "X"
+    },
+    {
+      "id": "05",
+      "nama": "10 TEI",
+      "jurusan": "TEI",
+      "tingkat": "X"
+    },
+    {
+      "id": "06",
+      "nama": "10 TPTU",
+      "jurusan": "TPTU",
+      "tingkat": "X"
+    },
+    {
+      "id": "07",
+      "nama": "10 TP",
+      "jurusan": "TP",
+      "tingkat": "X"
+    }
+  ],
+  "siswa": [
+    {
+      "nis": "2011",
+      "nama": "Afardin",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2012",
+      "nama": "Ahsan Izzudin",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2013",
+      "nama": "Elvi Komalasari",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2014",
+      "nama": "Fikran",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2015",
+      "nama": "Fikran Setiawan",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2016",
+      "nama": "Haikal",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2114",
+      "nama": "Imam Apriliansyah",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2017",
+      "nama": "Indra Jaya",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2018",
+      "nama": "Juliana",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2019",
+      "nama": "M. Putra Angga",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2020",
+      "nama": "M.gifar Ramadhoan",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2021",
+      "nama": "M.rizqi Fahreja",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2022",
+      "nama": "Muh. Rizky Pratama",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2023",
+      "nama": "Muh.adhitia Prasetio",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2024",
+      "nama": "Muhammad Adam",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2025",
+      "nama": "Muhammad Alfian",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2026",
+      "nama": "Muhammad Fadil",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2027",
+      "nama": "Muhammad Hidayat",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2028",
+      "nama": "Muhammad Imam Ruhul Jihad",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2029",
+      "nama": "Muhammad Marwan",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2030",
+      "nama": "Muhammad Raihan",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2031",
+      "nama": "Muhammad Ramadhan",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2032",
+      "nama": "Muliyansyah",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2033",
+      "nama": "Nurul Hidayanti",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2034",
+      "nama": "Rizky",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2035",
+      "nama": "Samsurizal",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2037",
+      "nama": "Uyun Anita",
+      "kelasId": "01"
+    },
+    {
+      "nis": "2038",
+      "nama": "Verdy",
+      "kelasId": "01"
+    },
+    {
+      "nis": "1941",
+      "nama": "FERDIAN",
+      "kelasId": "01"
+    },
+    {
+      "nis": "1951",
+      "nama": "MUHAMMAD ASRAF",
+      "kelasId": "01"
+    },
+    {
+      "nis": "0001",
+      "nama": "A'AN FATURRAHMAN",
+      "kelasId": "01"
+    },
+    {
+      "nis": "3118391073",
+      "nama": "Afgan",
+      "kelasId": "05"
+    },
+    {
+      "nis": "0112669003",
+      "nama": "Billa Safirah",
+      "kelasId": "05"
+    },
+    {
+      "nis": "0114928795",
+      "nama": "Fitri",
+      "kelasId": "05"
+    },
+    {
+      "nis": "3124851941",
+      "nama": "Safaradina Asylah",
+      "kelasId": "05"
+    },
+    {
+      "nis": "0156388447",
+      "nama": "Sinar",
+      "kelasId": "05"
+    },
+    {
+      "nis": "0115311675",
+      "nama": "Susanti",
+      "kelasId": "05"
+    },
+    {
+      "nis": "0121307483",
+      "nama": "Yayu Muliati",
+      "kelasId": "05"
+    },
+    {
+      "nis": "118695600",
+      "nama": "Alam Fadillah",
+      "kelasId": "02"
+    },
+    {
+      "nis": "114786704",
+      "nama": "Arif Rahman",
+      "kelasId": "02"
+    },
+    {
+      "nis": "0",
+      "nama": "Bulqis Fahdilla",
+      "kelasId": "02"
+    },
+    {
+      "nis": "3117060814",
+      "nama": "Fajariatun",
+      "kelasId": "02"
+    },
+    {
+      "nis": "109929275",
+      "nama": "Febriansyah",
+      "kelasId": "02"
+    },
+    {
+      "nis": "5205082903",
+      "nama": "Julia",
+      "kelasId": "02"
+    },
+    {
+      "nis": "105760799",
+      "nama": "Kanaya Larasati",
+      "kelasId": "02"
+    },
+    {
+      "nis": "115522825",
+      "nama": "M. Yusuf",
+      "kelasId": "02"
+    },
+    {
+      "nis": "117496473",
+      "nama": "Muhammad Faisal Al Buqhori",
+      "kelasId": "02"
+    },
+    {
+      "nis": "101752658",
+      "nama": "Nanda Rahmatullah",
+      "kelasId": "02"
+    },
+    {
+      "nis": "117390031",
+      "nama": "Nira Santika",
+      "kelasId": "02"
+    },
+    {
+      "nis": "101912599",
+      "nama": "Putri Cantika Ramadoan",
+      "kelasId": "02"
+    },
+    {
+      "nis": "312940949",
+      "nama": "Putri Nafizah Safitri",
+      "kelasId": "02"
+    },
+    {
+      "nis": "117314930",
+      "nama": "Riris",
+      "kelasId": "02"
+    },
+    {
+      "nis": "112430094",
+      "nama": "Sofian",
+      "kelasId": "02"
+    },
+    {
+      "nis": "95385422",
+      "nama": "Tri lestari",
+      "kelasId": "02"
+    },
+    {
+      "nis": "111523014",
+      "nama": "Yulianingsih",
+      "kelasId": "02"
+    },
+    {
+      "nis": "0111497874",
+      "nama": "Agustiawan",
+      "kelasId": "07"
+    },
+    {
+      "nis": "3117738278",
+      "nama": "Gilang Muslimin",
+      "kelasId": "07"
+    },
+    {
+      "nis": "0115586860",
+      "nama": "Janwar",
+      "kelasId": "07"
+    },
+    {
+      "nis": "0119392393",
+      "nama": "Juwaidin",
+      "kelasId": "07"
+    },
+    {
+      "nis": "114696566",
+      "nama": "Muhammad Arifin",
+      "kelasId": "07"
+    },
+    {
+      "nis": "3112267565",
+      "nama": "Muhamad Firas Muazam",
+      "kelasId": "07"
+    },
+    {
+      "nis": "0112139795",
+      "nama": "Rendra",
+      "kelasId": "07"
+    },
+    {
+      "nis": "3103435266",
+      "nama": "Saidin",
+      "kelasId": "07"
+    },
+    {
+      "nis": "0114800537",
+      "nama": "Sapril",
+      "kelasId": "07"
+    },
+    {
+      "nis": "0117847661",
+      "nama": "Ade Fales Putra",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0104242802",
+      "nama": "Adit Apriyadin",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0118245213",
+      "nama": "Afrijansyah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0103212831",
+      "nama": "Afrizal",
+      "kelasId": "04"
+    },
+    {
+      "nis": "3129964434",
+      "nama": "Aldi",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0112835434",
+      "nama": "Aldiansyah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0118820966",
+      "nama": "Alfa Revaldin",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0117097002",
+      "nama": "Alfarizal",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0106530017",
+      "nama": "Ardiansyah Putra",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0128129502",
+      "nama": "Awalul Muharam",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0109213850",
+      "nama": "Dani Darmawan Saputra",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0104371788",
+      "nama": "Fahrunsyah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0111848206",
+      "nama": "Fardiansyah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0118102441",
+      "nama": "Farhan Abas",
+      "kelasId": "04"
+    },
+    {
+      "nis": "119300185",
+      "nama": "Hidayatullah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0105987837",
+      "nama": "Irfan Wahyudin",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0105817379",
+      "nama": "M Syahdam",
+      "kelasId": "04"
+    },
+    {
+      "nis": "3110113834",
+      "nama": "M. Daffa Ramadhan",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0104079568",
+      "nama": "M. Fatir",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0126719344",
+      "nama": "M. Iksan Aditya",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0117868573",
+      "nama": "M. Septhyan",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0122696491",
+      "nama": "M.Yudan",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0102788177",
+      "nama": "Majliansyah",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0113344565",
+      "nama": "Moh. Alyd Khaiqal Febryan",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0028140719",
+      "nama": "Moh. Bagas",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0103813902",
+      "nama": "Moh. Rizki",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0101722947",
+      "nama": "Muhammad Adhar",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0114713426",
+      "nama": "Muhammad Syafrull Hady",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0119783208",
+      "nama": "Norman Nulhakim",
+      "kelasId": "04"
+    },
+    {
+      "nis": "3122799410",
+      "nama": "Putra Aditia",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0125318971",
+      "nama": "Putra Setiawan",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0113746485",
+      "nama": "Saiful Fajar Perdana",
+      "kelasId": "04"
+    },
+    {
+      "nis": "0112576678",
+      "nama": "Syarif Mukmin",
+      "kelasId": "04"
+    }
+  ],
+  "mapel": [
+    {
+      "id": "001",
+      "kode": "01",
+      "nama": "KKA",
+      "kelasIds": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ]
+    },
+    {
+      "id": "002",
+      "kode": "02",
+      "nama": "INFORMATIKA",
+      "kelasIds": [
+        "03",
+        "04"
+      ]
+    },
+    {
+      "id": "003",
+      "kode": "03",
+      "nama": "SISTEM KENDALI",
+      "kelasIds": [
+        "01"
+      ]
+    }
+  ],
   "tugas": [],
   "nilaiTugas": [],
   "kuis": [],
