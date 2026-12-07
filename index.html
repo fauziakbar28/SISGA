@@ -249,6 +249,8 @@
     <div class="card">
       <div class="card-title"><span class="material-icons">assessment</span> Rekap Nilai & Kehadiran</div>
       <div class="info-box">💡 Anda bisa mengedit nilai Tugas, Kuis, dan menambahkan <b>Nilai Personal (0-20)</b> langsung di tabel ini untuk mendongkrak nilai akhir.</div>
+          <div class="form-group"><label>Kelas</label>
+      <select class="form-control" id="rKelas" onchange="onRekapKelasChange()"><option value="">-- Pilih Kelas --</option></select>
       <select class="form-control" id="rMapel" onchange="loadRekap()"><option value="">-- Pilih Mapel --</option></select>
       <button class="btn btn-block btn-success" onclick="saveRekapManual()" style="margin-top:10px"><span class="material-icons">save</span> Simpan Semua Perubahan Nilai</button>
       <div id="rekapBox" style="margin-top:12px"></div>
