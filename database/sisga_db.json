@@ -1,582 +1,7603 @@
 {
   "kelas": [
     {
-      "id": "01",
-      "nama": "11 TITEL",
-      "jurusan": "TITEL",
+      "id": "K01",
+      "nama": "X TITEL",
+      "jurusan": "TEKNIK INSTALASI TENAGA LISTRIK",
+      "tingkat": "X"
+    },
+    {
+      "id": "K02",
+      "nama": "X DKV",
+      "jurusan": "DESAIN KOMUNIKASI VISUAL",
+      "tingkat": "X"
+    },
+    {
+      "id": "K03",
+      "nama": "X TP",
+      "jurusan": "TEKNIK PENGELASAN",
+      "tingkat": "X"
+    },
+    {
+      "id": "K04",
+      "nama": "X TE",
+      "jurusan": "TEKNIK ELEKTRONIKA",
+      "tingkat": "X"
+    },
+    {
+      "id": "K05",
+      "nama": "X TAB",
+      "jurusan": "TEKNIK ALAT BERAT",
+      "tingkat": "X"
+    },
+    {
+      "id": "K07",
+      "nama": "XI TITEL",
+      "jurusan": "TEKNIK INSTALASI TENAGA LISTRIK",
       "tingkat": "XI"
     },
     {
-      "id": "02",
-      "nama": "10 DKV",
-      "jurusan": "DKV",
-      "tingkat": "X"
+      "id": "K08",
+      "nama": "XII TITEL",
+      "jurusan": "TEKNIK INSTALASI TENAGA LISTRIK",
+      "tingkat": "XII"
     },
     {
-      "id": "03",
-      "nama": "10 TITEL",
-      "jurusan": "TITEL",
-      "tingkat": "X"
-    },
-    {
-      "id": "04",
-      "nama": "10 TAB",
-      "jurusan": "TAB",
-      "tingkat": "X"
-    },
-    {
-      "id": "05",
-      "nama": "10 TEI",
-      "jurusan": "TEI",
-      "tingkat": "X"
-    },
-    {
-      "id": "06",
-      "nama": "10 TPTU",
-      "jurusan": "TPTU",
-      "tingkat": "X"
-    },
-    {
-      "id": "07",
-      "nama": "10 TP",
-      "jurusan": "TP",
+      "id": "K09",
+      "nama": "X TPTU",
+      "jurusan": "TEKNIK PENDINGIN DAN TATA UDARA",
       "tingkat": "X"
     }
   ],
   "siswa": [
     {
-      "nis": "2011",
-      "nama": "Afardin",
-      "kelasId": "01"
+      "nis": "0119021945",
+      "nama": "A. Khairul Azam",
+      "kelasId": "K01"
     },
     {
-      "nis": "2012",
-      "nama": "Ahsan Izzudin",
-      "kelasId": "01"
+      "nis": "119021127",
+      "nama": "Abdul Ais",
+      "kelasId": "K01"
     },
     {
-      "nis": "2013",
-      "nama": "Elvi Komalasari",
-      "kelasId": "01"
+      "nis": "108424077",
+      "nama": "Adiansyah Putra",
+      "kelasId": "K01"
     },
     {
-      "nis": "2014",
-      "nama": "Fikran",
-      "kelasId": "01"
+      "nis": "0108758311",
+      "nama": "Adityar",
+      "kelasId": "K01"
     },
     {
-      "nis": "2015",
-      "nama": "Fikran Setiawan",
-      "kelasId": "01"
+      "nis": "3119546087",
+      "nama": "Adrian",
+      "kelasId": "K01"
     },
     {
-      "nis": "2016",
-      "nama": "Haikal",
-      "kelasId": "01"
+      "nis": "3124455101",
+      "nama": "Afdan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2114",
-      "nama": "Imam Apriliansyah",
-      "kelasId": "01"
+      "nis": "0119699209",
+      "nama": "Andin Setiawan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2017",
-      "nama": "Indra Jaya",
-      "kelasId": "01"
+      "nis": "3112451994",
+      "nama": "Armansyah",
+      "kelasId": "K01"
     },
     {
-      "nis": "2018",
-      "nama": "Juliana",
-      "kelasId": "01"
+      "nis": "0113642480",
+      "nama": "Bimo Saputra",
+      "kelasId": "K01"
     },
     {
-      "nis": "2019",
-      "nama": "M. Putra Angga",
-      "kelasId": "01"
+      "nis": "3080085554",
+      "nama": "Dede Irawan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2020",
-      "nama": "M.gifar Ramadhoan",
-      "kelasId": "01"
+      "nis": "0127934950",
+      "nama": "Faris Indra",
+      "kelasId": "K01"
     },
     {
-      "nis": "2021",
-      "nama": "M.rizqi Fahreja",
-      "kelasId": "01"
+      "nis": "104859308",
+      "nama": "Fatir Rahman",
+      "kelasId": "K01"
     },
     {
-      "nis": "2022",
-      "nama": "Muh. Rizky Pratama",
-      "kelasId": "01"
+      "nis": "0117376630",
+      "nama": "Hadis",
+      "kelasId": "K01"
     },
     {
-      "nis": "2023",
-      "nama": "Muh.adhitia Prasetio",
-      "kelasId": "01"
+      "nis": "0122042766",
+      "nama": "Hizbullah Umar",
+      "kelasId": "K01"
     },
     {
-      "nis": "2024",
-      "nama": "Muhammad Adam",
-      "kelasId": "01"
+      "nis": "0119646502",
+      "nama": "Ihra",
+      "kelasId": "K01"
     },
     {
-      "nis": "2025",
-      "nama": "Muhammad Alfian",
-      "kelasId": "01"
+      "nis": "104518109",
+      "nama": "Iksan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2026",
-      "nama": "Muhammad Fadil",
-      "kelasId": "01"
+      "nis": "119609158",
+      "nama": "Iyan Saputra",
+      "kelasId": "K01"
     },
     {
-      "nis": "2027",
-      "nama": "Muhammad Hidayat",
-      "kelasId": "01"
+      "nis": "0112251694",
+      "nama": "Khaerul Azam",
+      "kelasId": "K01"
     },
     {
-      "nis": "2028",
-      "nama": "Muhammad Imam Ruhul Jihad",
-      "kelasId": "01"
+      "nis": "0122331499",
+      "nama": "L. Muhamad Satria Hadinata",
+      "kelasId": "K03"
     },
     {
-      "nis": "2029",
-      "nama": "Muhammad Marwan",
-      "kelasId": "01"
+      "nis": "0104626771",
+      "nama": "M. Amirullah Al Amin",
+      "kelasId": "K01"
     },
     {
-      "nis": "2030",
-      "nama": "Muhammad Raihan",
-      "kelasId": "01"
+      "nis": "0119483606",
+      "nama": "M. Khairul Imam",
+      "kelasId": "K01"
     },
     {
-      "nis": "2031",
-      "nama": "Muhammad Ramadhan",
-      "kelasId": "01"
+      "nis": "104704757",
+      "nama": "M. Khalil Gibran",
+      "kelasId": "K01"
     },
     {
-      "nis": "2032",
-      "nama": "Muliyansyah",
-      "kelasId": "01"
+      "nis": "3104453600",
+      "nama": "M. Satria",
+      "kelasId": "K01"
     },
     {
-      "nis": "2033",
-      "nama": "Nurul Hidayanti",
-      "kelasId": "01"
+      "nis": "113014576",
+      "nama": "Moh. Firgiawan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2034",
-      "nama": "Rizky",
-      "kelasId": "01"
+      "nis": "3121903029",
+      "nama": "Muhammad Alfa",
+      "kelasId": "K01"
     },
     {
-      "nis": "2035",
-      "nama": "Samsurizal",
-      "kelasId": "01"
+      "nis": "3111145892",
+      "nama": "Muhammad Bagus Kurniawan",
+      "kelasId": "K01"
     },
     {
-      "nis": "2037",
-      "nama": "Uyun Anita",
-      "kelasId": "01"
+      "nis": "0109498466",
+      "nama": "Muhammad Fajril",
+      "kelasId": "K01"
     },
     {
-      "nis": "2038",
-      "nama": "Verdy",
-      "kelasId": "01"
+      "nis": "1125587887",
+      "nama": "Muhammad Izan",
+      "kelasId": "K01"
     },
     {
-      "nis": "1941",
-      "nama": "FERDIAN",
-      "kelasId": "01"
+      "nis": "0128092329",
+      "nama": "Muhammad Risky Saputra",
+      "kelasId": "K01"
     },
     {
-      "nis": "1951",
-      "nama": "MUHAMMAD ASRAF",
-      "kelasId": "01"
+      "nis": "3117728447",
+      "nama": "Muhammad Syawal",
+      "kelasId": "K01"
     },
     {
-      "nis": "0001",
-      "nama": "A'AN FATURRAHMAN",
-      "kelasId": "01"
+      "nis": "3103649460",
+      "nama": "Ridha",
+      "kelasId": "K01"
     },
     {
-      "nis": "3118391073",
-      "nama": "Afgan",
-      "kelasId": "05"
+      "nis": "3103146008",
+      "nama": "Rizki Langit Ramadhan",
+      "kelasId": "K01"
     },
     {
-      "nis": "0112669003",
-      "nama": "Billa Safirah",
-      "kelasId": "05"
-    },
-    {
-      "nis": "0114928795",
-      "nama": "Fitri",
-      "kelasId": "05"
-    },
-    {
-      "nis": "3124851941",
-      "nama": "Safaradina Asylah",
-      "kelasId": "05"
-    },
-    {
-      "nis": "0156388447",
-      "nama": "Sinar",
-      "kelasId": "05"
-    },
-    {
-      "nis": "0115311675",
-      "nama": "Susanti",
-      "kelasId": "05"
-    },
-    {
-      "nis": "0121307483",
-      "nama": "Yayu Muliati",
-      "kelasId": "05"
-    },
-    {
-      "nis": "118695600",
-      "nama": "Alam Fadillah",
-      "kelasId": "02"
-    },
-    {
-      "nis": "114786704",
-      "nama": "Arif Rahman",
-      "kelasId": "02"
-    },
-    {
-      "nis": "0",
-      "nama": "Bulqis Fahdilla",
-      "kelasId": "02"
-    },
-    {
-      "nis": "3117060814",
-      "nama": "Fajariatun",
-      "kelasId": "02"
-    },
-    {
-      "nis": "109929275",
-      "nama": "Febriansyah",
-      "kelasId": "02"
-    },
-    {
-      "nis": "5205082903",
-      "nama": "Julia",
-      "kelasId": "02"
-    },
-    {
-      "nis": "105760799",
-      "nama": "Kanaya Larasati",
-      "kelasId": "02"
-    },
-    {
-      "nis": "115522825",
-      "nama": "M. Yusuf",
-      "kelasId": "02"
-    },
-    {
-      "nis": "117496473",
-      "nama": "Muhammad Faisal Al Buqhori",
-      "kelasId": "02"
-    },
-    {
-      "nis": "101752658",
-      "nama": "Nanda Rahmatullah",
-      "kelasId": "02"
-    },
-    {
-      "nis": "117390031",
-      "nama": "Nira Santika",
-      "kelasId": "02"
-    },
-    {
-      "nis": "101912599",
-      "nama": "Putri Cantika Ramadoan",
-      "kelasId": "02"
-    },
-    {
-      "nis": "312940949",
-      "nama": "Putri Nafizah Safitri",
-      "kelasId": "02"
-    },
-    {
-      "nis": "117314930",
-      "nama": "Riris",
-      "kelasId": "02"
-    },
-    {
-      "nis": "112430094",
-      "nama": "Sofian",
-      "kelasId": "02"
-    },
-    {
-      "nis": "95385422",
-      "nama": "Tri lestari",
-      "kelasId": "02"
-    },
-    {
-      "nis": "111523014",
-      "nama": "Yulianingsih",
-      "kelasId": "02"
+      "nis": "3111543096",
+      "nama": "Sandy Arya Wardana",
+      "kelasId": "K01"
     },
     {
       "nis": "0111497874",
       "nama": "Agustiawan",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "3117738278",
       "nama": "Gilang Muslimin",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "0115586860",
       "nama": "Janwar",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "0119392393",
       "nama": "Juwaidin",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "114696566",
       "nama": "Muhammad Arifin",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "3112267565",
       "nama": "Muhamad Firas Muazam",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "0112139795",
       "nama": "Rendra",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "3103435266",
       "nama": "Saidin",
-      "kelasId": "07"
+      "kelasId": "K03"
     },
     {
       "nis": "0114800537",
       "nama": "Sapril",
-      "kelasId": "07"
+      "kelasId": "K03"
+    },
+    {
+      "nis": "118695600",
+      "nama": "Alam Fadillah",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "114786704",
+      "nama": "Arif Rahman",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "0",
+      "nama": "Bulqis Fahdilla",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "3117060814",
+      "nama": "Fajariatun",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "109929275",
+      "nama": "Febriansyah",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "5205082903",
+      "nama": "Julia",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "105760799",
+      "nama": "Kanaya Larasati",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "115522825",
+      "nama": "M. Yusuf",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "117496473",
+      "nama": "Muhammad Faisal Al Buqhori",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "101752658",
+      "nama": "Nanda Rahmatullah",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "117390031",
+      "nama": "Nira Santika",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "101912599",
+      "nama": "Putri Cantika Ramadoan",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "312940949",
+      "nama": "Putri Nafizah Safitri",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "117314930",
+      "nama": "Riris",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "112430094",
+      "nama": "Sofian",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "95385422",
+      "nama": "Tri lestari",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "111523014",
+      "nama": "Yulianingsih",
+      "kelasId": "K02"
     },
     {
       "nis": "0117847661",
       "nama": "Ade Fales Putra",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0104242802",
       "nama": "Adit Apriyadin",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0118245213",
       "nama": "Afrijansyah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0103212831",
       "nama": "Afrizal",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "3129964434",
       "nama": "Aldi",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0112835434",
       "nama": "Aldiansyah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0118820966",
       "nama": "Alfa Revaldin",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0117097002",
       "nama": "Alfarizal",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0106530017",
       "nama": "Ardiansyah Putra",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0128129502",
       "nama": "Awalul Muharam",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0109213850",
       "nama": "Dani Darmawan Saputra",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0104371788",
       "nama": "Fahrunsyah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0111848206",
       "nama": "Fardiansyah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0118102441",
       "nama": "Farhan Abas",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "119300185",
       "nama": "Hidayatullah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0105987837",
       "nama": "Irfan Wahyudin",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0105817379",
       "nama": "M Syahdam",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "3110113834",
       "nama": "M. Daffa Ramadhan",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0104079568",
       "nama": "M. Fatir",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0126719344",
       "nama": "M. Iksan Aditya",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0117868573",
       "nama": "M. Septhyan",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0122696491",
       "nama": "M.Yudan",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0102788177",
       "nama": "Majliansyah",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0113344565",
       "nama": "Moh. Alyd Khaiqal Febryan",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0028140719",
       "nama": "Moh. Bagas",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0103813902",
       "nama": "Moh. Rizki",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0101722947",
       "nama": "Muhammad Adhar",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0114713426",
       "nama": "Muhammad Syafrull Hady",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0119783208",
       "nama": "Norman Nulhakim",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "3122799410",
       "nama": "Putra Aditia",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0125318971",
       "nama": "Putra Setiawan",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0113746485",
       "nama": "Saiful Fajar Perdana",
-      "kelasId": "04"
+      "kelasId": "K05"
     },
     {
       "nis": "0112576678",
       "nama": "Syarif Mukmin",
-      "kelasId": "04"
+      "kelasId": "K05"
+    },
+    {
+      "nis": "0112669003",
+      "nama": "Billa Safirah",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0114928795",
+      "nama": "Fitri",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "3124851941",
+      "nama": "Safaradina Asylah",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0156388447",
+      "nama": "Sinar",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0115311675",
+      "nama": "Susanti",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0121307483",
+      "nama": "Yayu Muliati",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "2011",
+      "nama": "Afardin",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2012",
+      "nama": "Ahsan Izzudin",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2013",
+      "nama": "Elvi Komalasari",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2014",
+      "nama": "Fikran",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2015",
+      "nama": "Fikran Setiawan",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2016",
+      "nama": "Haikal",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2114",
+      "nama": "Imam Apriliansyah",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2017",
+      "nama": "Indra Jaya",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2018",
+      "nama": "Juliana",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2019",
+      "nama": "M. Putra Angga",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2020",
+      "nama": "M.gifar Ramadhoan",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2021",
+      "nama": "M.rizqi Fahreja",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2022",
+      "nama": "Muh. Rizky Pratama",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2023",
+      "nama": "Muh.adhitia Prasetio",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2024",
+      "nama": "Muhammad Adam",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2025",
+      "nama": "Muhammad Alfian",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2026",
+      "nama": "Muhammad Fadil",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2027",
+      "nama": "Muhammad Hidayat",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2028",
+      "nama": "Muhammad Imam Ruhul Jihad",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2029",
+      "nama": "Muhammad Marwan",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2030",
+      "nama": "Muhammad Raihan",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2031",
+      "nama": "Muhammad Ramadhan",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2032",
+      "nama": "Muliyansyah",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2033",
+      "nama": "Nurul Hidayanti",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2034",
+      "nama": "Rizky",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2035",
+      "nama": "Samsurizal",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2037",
+      "nama": "Uyun Anita",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2038",
+      "nama": "Verdy",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "1941",
+      "nama": "FERDIAN",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "1951",
+      "nama": "MUHAMMAD ASRAF",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "2010",
+      "nama": "AAN FATURAHMAN",
+      "kelasId": "K07"
+    },
+    {
+      "nis": "0001",
+      "nama": "Hendra",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0003",
+      "nama": "Kamariya",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0004",
+      "nama": "Zaskia Azzahra",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "010",
+      "nama": "SAHWAN",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "0988",
+      "nama": "Abdul Sagaf Maulana",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "0909",
+      "nama": "Arif Praditiya Saputra",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "8788",
+      "nama": "Jidan Muhammad Hatam",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "0999",
+      "nama": "Afrizal UH",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "7777",
+      "nama": "Didin April USman",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "7772",
+      "nama": "Satriya",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "8787",
+      "nama": "Abdul Azam",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "6666",
+      "nama": "AZmin",
+      "kelasId": "K09"
+    },
+    {
+      "nis": "83646",
+      "nama": "Muhammad Fadilah",
+      "kelasId": "K05"
+    },
+    {
+      "nis": "183866",
+      "nama": "JUMRA ANGGRIANI",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "82934",
+      "nama": "Saidah Yuliandini",
+      "kelasId": "K02"
+    },
+    {
+      "nis": "764448",
+      "nama": "Yuni Sara",
+      "kelasId": "K02"
     }
   ],
   "mapel": [
     {
-      "id": "001",
-      "kode": "01",
-      "nama": "KKA",
+      "id": "M01",
+      "kode": "KKA",
+      "nama": "KODING DAN KECERDASAN ARTIFISIAL",
       "kelasIds": [
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07"
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K09"
       ]
     },
     {
-      "id": "002",
-      "kode": "02",
+      "id": "M02",
+      "kode": "IF",
       "nama": "INFORMATIKA",
       "kelasIds": [
-        "03",
-        "04"
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05"
       ]
     },
     {
-      "id": "003",
-      "kode": "03",
+      "id": "M03",
+      "kode": "S2",
       "nama": "SISTEM KENDALI",
       "kelasIds": [
-        "01"
+        "K07",
+        "K08"
+      ]
+    },
+    {
+      "id": "M04",
+      "kode": "MAPIL",
+      "nama": "MATA PELAJARAN PILIHAN",
+      "kelasIds": [
+        "K09"
       ]
     }
   ],
-  "tugas": [],
-  "nilaiTugas": [],
-  "kuis": [],
-  "nilaiKuis": [],
-  "absen": [],
+  "tugas": [
+    {
+      "id": "T17921151220381uejg",
+      "mapelId": "M03",
+      "judul": "Buat program plc",
+      "deskripsi": "Motor dua arah",
+      "deadline": "2026-10-24",
+      "bobot": "10"
+    },
+    {
+      "id": "T17921153185225kj1m",
+      "mapelId": "M01",
+      "judul": "Buat banner iklan lalu post di medsos masing2",
+      "deskripsi": "Gunakan chatgpt untuk membuat banner iklan kulidompu.vercel.app lalu banner tersebut diposting di akun tiktok masing2. Setelah itu follow akun tiktok @kmbali1.com",
+      "deadline": "2026-10-24",
+      "bobot": "20"
+    }
+  ],
+  "nilaiTugas": [
+    {
+      "id": "NT1792116594760coibd",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "118695600",
+      "nilai": "75",
+      "feedback": "Bagus terus perbaiki semangat belajarnya",
+      "tglSubmit": "2026-10-16",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925448854334vvqc",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2012",
+      "nilai": "80",
+      "feedback": "Perbaiki terus kemampuanc",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925473563844mb6k",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2038",
+      "nilai": "70",
+      "feedback": "Jangan menyonyek",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925475015497fjk8",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2030",
+      "nilai": "70",
+      "feedback": "Bagus, kembangkan",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925475963696fy4w",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2025",
+      "nilai": "75",
+      "feedback": "Pake otak lebih sering",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1792549141629juz4u",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2034",
+      "nilai": "70",
+      "feedback": "Terus semangat",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1792549657877atlqw",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2033",
+      "nilai": "70",
+      "feedback": "Pake otak lebih sering",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT179254974302826j0y",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2013",
+      "nilai": "70",
+      "feedback": "Mantap kembanglan",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925498219559qf7t",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2018",
+      "nilai": "71",
+      "feedback": "Semangat",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1792549921019wb6g6",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2037",
+      "nilai": "70",
+      "feedback": "Semangat dan bergairah dalam belajar",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1792549982931ofdj0",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2021",
+      "nilai": "72",
+      "feedback": "Hebat, teruskan dengan semangat",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17925501194838p7ap",
+      "tugasId": "T17921151220381uejg",
+      "siswaNis": "2020",
+      "nilai": "70",
+      "feedback": "Terus mencoba dengan semangat",
+      "tglSubmit": "2026-10-21",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1792680104123x6215",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "3117060814",
+      "nilai": "75",
+      "feedback": "Jangan lupa posting",
+      "tglSubmit": "2026-10-22",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1793416162650yminv",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "312940949",
+      "nilai": "75",
+      "feedback": "Bagus",
+      "tglSubmit": "2026-10-31",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1793416207874zoqh9",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "111523014",
+      "nilai": "75",
+      "feedback": "Good",
+      "tglSubmit": "2026-10-31",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT17934164478740viej",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "117496473",
+      "nilai": "75",
+      "feedback": "Good",
+      "tglSubmit": "2026-10-31",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1793416536705qhsru",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "109929275",
+      "nilai": "75",
+      "feedback": "Good",
+      "tglSubmit": "2026-10-31",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    },
+    {
+      "id": "NT1793416608908tlb41",
+      "tugasId": "T17921153185225kj1m",
+      "siswaNis": "95385422",
+      "nilai": "75",
+      "feedback": "Good",
+      "tglSubmit": "2026-10-31",
+      "kodeBukti": "-",
+      "jawabanUrl": ""
+    }
+  ],
+  "kuis": [
+    {
+      "id": "K17883859117202rexc",
+      "mapelId": "M02",
+      "judul": "Berpikir Komputasional",
+      "durasi": "30",
+      "bobot": "20",
+      "soal": [
+        {
+          "tipe": "esai",
+          "pertanyaan": "Uraikan dengan bahasa Anda sendiri apa yang dimaksud dengan berpikir komputasional! Mengapa kemampuan tersebut penting dalam kehidupan sehari-hari, meskipun seseorang tidak bekerja sebagai programmer?",
+          "jawabanIdeal": "Pengertian berpikir komputasional\nBerpikir komputasional adalah cara berpikir untuk memecahkan masalah secara logis, sistematis, dan terstruktur, sehingga solusi dapat dilakukan oleh manusia maupun komputer. Kemampuan ini penting karena dapat membantu menyelesaikan berbagai masalah sehari-hari dengan lebih efektif dan teratur."
+        },
+        {
+          "tipe": "esai",
+          "pertanyaan": "Buatkan contoh kasus sederhana yang kamu hadapi sehari - hari lalu buat penyelesaiannya dengan konsep berpikir komputasional. ",
+          "jawabanIdeal": ""
+        },
+        {
+          "tipe": "esai",
+          "pertanyaan": "Uraikan tentang 4 tahap konsep berpikir komputasional",
+          "jawabanIdeal": ""
+        },
+        {
+          "tipe": "esai",
+          "pertanyaan": "BuatlahAlgoritma sederhana untuk menyelesaikan kegiatan berbelanja di pasar dompu",
+          "jawabanIdeal": ""
+        },
+        {
+          "tipe": "esai",
+          "pertanyaan": "Anda sering dihukum oleh guru karena terlambat masuk sekolah. Dari masalah ini, buatlah Dekomposisinya. ",
+          "jawabanIdeal": ""
+        }
+      ]
+    },
+    {
+      "id": "K17927168050294tufe",
+      "mapelId": "M02",
+      "judul": "Microsoft word",
+      "durasi": "30",
+      "bobot": "10",
+      "soal": [
+        {
+          "tipe": "esai",
+          "pertanyaan": "Langkah membuka dan menyimpan di ms word",
+          "jawabanIdeal": "Fff"
+        }
+      ]
+    }
+  ],
+  "nilaiKuis": [
+    {
+      "id": "NK1792717337369ivev4",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0106530017",
+      "nilaiPG": "",
+      "nilaiEsai": "90",
+      "nilai": 90,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792717503650ts2pk",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0105817379",
+      "nilaiPG": "",
+      "nilaiEsai": "90",
+      "nilai": 90,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792717561550yc44z",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "3110113834",
+      "nilaiPG": "",
+      "nilaiEsai": "95",
+      "nilai": 95,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792717641378mkv53",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0117868573",
+      "nilaiPG": "",
+      "nilaiEsai": "90",
+      "nilai": 90,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792717817002b2zkt",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0119783208",
+      "nilaiPG": "",
+      "nilaiEsai": "95",
+      "nilai": 95,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792717881761dp1rm",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "3122799410",
+      "nilaiPG": "",
+      "nilaiEsai": "0",
+      "nilai": 0,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792718018695lit5p",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0125318971",
+      "nilaiPG": "",
+      "nilaiEsai": "0",
+      "nilai": 0,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792718391510kdpsk",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0118820966",
+      "nilaiPG": "",
+      "nilaiEsai": "75",
+      "nilai": 75,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK17927184972630b479",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0118102441",
+      "nilaiPG": "",
+      "nilaiEsai": "95",
+      "nilai": 95,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792718562148ses4w",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0126719344",
+      "nilaiPG": "",
+      "nilaiEsai": "95",
+      "nilai": 95,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792718671923vhrbv",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0103813902",
+      "nilaiPG": "",
+      "nilaiEsai": "0",
+      "nilai": 0,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    },
+    {
+      "id": "NK1792718780568q0vql",
+      "kuisId": "K17927168050294tufe",
+      "siswaNis": "0113746485",
+      "nilaiPG": "",
+      "nilaiEsai": "70",
+      "nilai": 70,
+      "tglSubmit": "2026-10-23",
+      "kodeBukti": "-"
+    }
+  ],
+  "absen": [
+    {
+      "id": "A1788359689132k6olh",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A178835968913275c4s",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689132v8iyt",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689132s4swv",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689132ugymf",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891322cogs",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689132lbisl",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "S"
+    },
+    {
+      "id": "A1788359689132nb3gk",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689132isoi9",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689133dbhss",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134ghjvj",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134n9wgw",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891345ewg3",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134fsghx",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891346gwuq",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134peqzw",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891340ogcv",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134f77mg",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134bfirz",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134wtoxh",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891347oe0p",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134pwmu5",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891346lyc5",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134vkx8y",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134p1ykb",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134xq59a",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891342ot05",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891346rz1d",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883596891343byze",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134bkic4",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788359689134w2pqe",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A178835968913473c2c",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "A"
+    },
+    {
+      "id": "A1788359689134g5yll",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-02",
+      "status": "A"
+    },
+    {
+      "id": "A1788386392477d1rph",
+      "siswaNis": "104518109",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477ywfa9",
+      "siswaNis": "104704757",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477nmjpa",
+      "siswaNis": "104859308",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477q9cyn",
+      "siswaNis": "108424077",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477sqazu",
+      "siswaNis": "113014576",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883863924776ww1g",
+      "siswaNis": "119021127",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477c4i56",
+      "siswaNis": "119609158",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883863924772v1si",
+      "siswaNis": "1125587887",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477l51ds",
+      "siswaNis": "3080085554",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477701kk",
+      "siswaNis": "3103146008",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477j18xo",
+      "siswaNis": "3103649460",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477e9ke9",
+      "siswaNis": "3104453600",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883863924778kby2",
+      "siswaNis": "3111145892",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477q03gw",
+      "siswaNis": "3111543096",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477inrtr",
+      "siswaNis": "3112451994",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477xh4zc",
+      "siswaNis": "3117728447",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883863924776tmfi",
+      "siswaNis": "3119546087",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477os6p7",
+      "siswaNis": "3121903029",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A17883863924771f2yr",
+      "siswaNis": "3124455101",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477m82tq",
+      "siswaNis": "0128092329",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477ryo6j",
+      "siswaNis": "0109498466",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477go6gc",
+      "siswaNis": "0119483606",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477fxkeq",
+      "siswaNis": "0104626771",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477q6t0o",
+      "siswaNis": "0122331499",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477gjc6z",
+      "siswaNis": "0112251694",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477qmaqv",
+      "siswaNis": "0119646502",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477812hx",
+      "siswaNis": "0122042766",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477oqnt5",
+      "siswaNis": "0117376630",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477u3vs6",
+      "siswaNis": "0127934950",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A178838639247710q7l",
+      "siswaNis": "0113642480",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477y1ruk",
+      "siswaNis": "0119699209",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477xhtx0",
+      "siswaNis": "0108758311",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788386392477j2nw8",
+      "siswaNis": "0119021945",
+      "mapelId": "M02",
+      "kelasId": "K01",
+      "tanggal": "2026-09-02",
+      "status": "H"
+    },
+    {
+      "id": "A1788572551510qcaau",
+      "siswaNis": "3124851941",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "H"
+    },
+    {
+      "id": "A1788572551510fct2w",
+      "siswaNis": "0112669003",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "H"
+    },
+    {
+      "id": "A17885725515103sofy",
+      "siswaNis": "0114928795",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "A"
+    },
+    {
+      "id": "A1788572551510cfm6j",
+      "siswaNis": "0156388447",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "H"
+    },
+    {
+      "id": "A1788572551510qilnk",
+      "siswaNis": "0115311675",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "H"
+    },
+    {
+      "id": "A1788572551510opmj9",
+      "siswaNis": "0121307483",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "I"
+    },
+    {
+      "id": "A1788572551510ptrm7",
+      "siswaNis": "0001",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "A"
+    },
+    {
+      "id": "A17885725515101srvw",
+      "siswaNis": "0003",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "A"
+    },
+    {
+      "id": "A1788572551510zyt2i",
+      "siswaNis": "0004",
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "tanggal": "2026-09-05",
+      "status": "H"
+    },
+    {
+      "id": "A17889151460322ftkc",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A178891514603289deu",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146032bqfnd",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146032wr1py",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032l8wcb",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032behb1",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032co1nx",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032p3usq",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A17889151460324cdvz",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146032nwjta",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032pgge7",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A17889151460323ep55",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032j3du7",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032gexcc",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146032vcl9q",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033b039c",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146033p28mn",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146033ub61m",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "I"
+    },
+    {
+      "id": "A1788915146033tghq3",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033ohl96",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033pdxxa",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033qpise",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146033q22fc",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033dvmx7",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A178891514603364l0t",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033j7f2t",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A17889151460338gpob",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033iubr6",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788915146033xmwn3",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033153mr",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788915146033qvxlx",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788925640501vfcb0",
+      "siswaNis": "6666",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788925640501wbfir",
+      "siswaNis": "7772",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788925640501ifuw4",
+      "siswaNis": "7777",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "I"
+    },
+    {
+      "id": "A1788925640501g1rpy",
+      "siswaNis": "8787",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788925640501nrk3g",
+      "siswaNis": "8788",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1788925640502atlx0",
+      "siswaNis": "010",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788925640502vyvho",
+      "siswaNis": "0988",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A178892564050240giw",
+      "siswaNis": "0909",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "H"
+    },
+    {
+      "id": "A1788925640502cedof",
+      "siswaNis": "0999",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "tanggal": "2026-09-09",
+      "status": "A"
+    },
+    {
+      "id": "A1789086972497sxixl",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497pxsfp",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "A"
+    },
+    {
+      "id": "A17890869724978xo28",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497liq6v",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497fbvyg",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497892hz",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724974g9tb",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A178908697249707tk9",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497mz6k9",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724979fkq5",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497hmnu0",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497kkk0t",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "A"
+    },
+    {
+      "id": "A1789086972497wlrtc",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497p86xo",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497zkwuo",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724975onb7",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724975pzia",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497j7dj3",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497eky1h",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "A"
+    },
+    {
+      "id": "A1789086972497hatji",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497513tk",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497tg07y",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A178908697249793zcr",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497zyo25",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "A"
+    },
+    {
+      "id": "A17890869724972zfar",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497xchlz",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497ntifp",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724971znme",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "A"
+    },
+    {
+      "id": "A1789086972497h0ld0",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497fzj4o",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724979p54l",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497qx0sj",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A1789086972497yl3it",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17890869724974vbkc",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-11",
+      "status": "H"
+    },
+    {
+      "id": "A17901203787291tfnb",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729ou6zu",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729jx358",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729dsh9s",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729w5fe9",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A17901203787298w378",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A17901203787297pxbm",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729cpzpq",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729dmch5",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729tb439",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729rsewm",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729iiczy",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729aif2y",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729qgqsj",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729td8m0",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729o5rvb",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729w26b7",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729b16kd",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A17901203787291rsh6",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729bs2eo",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729w6cfb",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729frq7f",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729c52f0",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729c3n6o",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729wv03t",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729rvrwx",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729irss6",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729y35qb",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790120378729tysjt",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729fn2yx",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "H"
+    },
+    {
+      "id": "A1790120378729pbado",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-09-22",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678736llrp6",
+      "siswaNis": "0",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A1790140678736mjdsk",
+      "siswaNis": "95385422",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A179014067873615vm1",
+      "siswaNis": "101752658",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A179014067873696nda",
+      "siswaNis": "101912599",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678736yrncb",
+      "siswaNis": "105760799",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A17901406787366dta8",
+      "siswaNis": "109929275",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678736ckwji",
+      "siswaNis": "111523014",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678736lrtox",
+      "siswaNis": "112430094",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678736xele3",
+      "siswaNis": "114786704",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A17901406787379apbo",
+      "siswaNis": "115522825",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A17901406787371d1s0",
+      "siswaNis": "117314930",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A17901406787376kwac",
+      "siswaNis": "117390031",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A1790140678737f2hx1",
+      "siswaNis": "117496473",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A1790140678737yr5qz",
+      "siswaNis": "118695600",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678737ar2z6",
+      "siswaNis": "312940949",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "H"
+    },
+    {
+      "id": "A1790140678737d5yrs",
+      "siswaNis": "3117060814",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790140678737jd2v9",
+      "siswaNis": "5205082903",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-09-23",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243870opo6f",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243870n0j2d",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438707k1yp",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438700vcsc",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438703bdxx",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243870o60b2",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243870026bi",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243870xqtp7",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243870zlk2w",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A179029524387167zv2",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871y9iho",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871fgv7q",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A17902952438718zuap",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871eby3t",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438716dhfc",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A17902952438716598p",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A17902952438719be03",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438717p130",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243871rd9fx",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243871zh8ps",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A179029524387174k5t",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438715g30e",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871gzq32",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871lgk00",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243871ke97d",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243871uu84m",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871b4mqf",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871kdveb",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871hlghg",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871lmr00",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871qkqgj",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17902952438711zzku",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790295243871q5d68",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790295243871wnsjr",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480693kpyx",
+      "siswaNis": "104518109",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480694657j",
+      "siswaNis": "104704757",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048069jij6t",
+      "siswaNis": "104859308",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069sjiz1",
+      "siswaNis": "108424077",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480699m2bn",
+      "siswaNis": "113014576",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069d2c72",
+      "siswaNis": "119021127",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048069wvhyq",
+      "siswaNis": "119609158",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048069do1rl",
+      "siswaNis": "1125587887",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480698urmw",
+      "siswaNis": "3080085554",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480699mr1v",
+      "siswaNis": "3103146008",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069f9x92",
+      "siswaNis": "3103649460",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069mxo20",
+      "siswaNis": "3104453600",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "S"
+    },
+    {
+      "id": "A17903030480692j9xl",
+      "siswaNis": "3111145892",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069aff9k",
+      "siswaNis": "3111543096",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048069czg3a",
+      "siswaNis": "3112451994",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048069dhmji",
+      "siswaNis": "3117728447",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480695u3tj",
+      "siswaNis": "3119546087",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070be1a6",
+      "siswaNis": "3121903029",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070g7ps8",
+      "siswaNis": "3124455101",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A17903030480701bm18",
+      "siswaNis": "0119021945",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070zhs8h",
+      "siswaNis": "0108758311",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070wyuk2",
+      "siswaNis": "0119699209",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070w1sbp",
+      "siswaNis": "0113642480",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048070jvaa9",
+      "siswaNis": "0127934950",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070qaiyq",
+      "siswaNis": "0117376630",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A179030304807090dqn",
+      "siswaNis": "0122042766",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048070bz494",
+      "siswaNis": "0119646502",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A17903030480706ujmm",
+      "siswaNis": "0112251694",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480709zmhw",
+      "siswaNis": "0122331499",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790303048070462yg",
+      "siswaNis": "0104626771",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048070lrq0x",
+      "siswaNis": "0119483606",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903030480708hi23",
+      "siswaNis": "0109498466",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A1790303048070z1gad",
+      "siswaNis": "0128092329",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556yavdv",
+      "siswaNis": "114696566",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556mbyes",
+      "siswaNis": "3103435266",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556mzgzp",
+      "siswaNis": "3112267565",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556jv4nn",
+      "siswaNis": "3117738278",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556up35x",
+      "siswaNis": "0115586860",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "H"
+    },
+    {
+      "id": "A17903808015565hlii",
+      "siswaNis": "0111497874",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556egfi1",
+      "siswaNis": "0119392393",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556na2ft",
+      "siswaNis": "0112139795",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790380801556rct8q",
+      "siswaNis": "0114800537",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-09-25",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544xarti",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245446ylhv",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544fpsid",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544nc6gi",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544jykum",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544jxzct",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245445galr",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544s8sl5",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544hxsoh",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544bq7db",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544ep26e",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245446iu43",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544rxcpg",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245442cu2l",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544w5chd",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544f7oiv",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A179090122454413n0u",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A179090122454494q14",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245447iavl",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A17909012245441ifa1",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544vb6m7",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245440nmzw",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544ewr24",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245444r4ae",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544idd6w",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A179090122454491wmr",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544wdt0p",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544dbkad",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544s7zad",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544cwm4a",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790901224544o6ivp",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A17909012245448pn5t",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790901224544pzwj2",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909012245441ccpz",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281q4hll",
+      "siswaNis": "104518109",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281u3fv8",
+      "siswaNis": "104704757",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281vgixk",
+      "siswaNis": "104859308",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281h3psp",
+      "siswaNis": "108424077",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281shm21",
+      "siswaNis": "113014576",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281xaicy",
+      "siswaNis": "119021127",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A17909076982816d6ut",
+      "siswaNis": "119609158",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281uqjx3",
+      "siswaNis": "1125587887",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909076982813gp0n",
+      "siswaNis": "3080085554",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281zhh46",
+      "siswaNis": "3103146008",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281jcgm4",
+      "siswaNis": "3103649460",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281rcflb",
+      "siswaNis": "3104453600",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281uskfq",
+      "siswaNis": "3111145892",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281kk3z5",
+      "siswaNis": "3111543096",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281w8bke",
+      "siswaNis": "3112451994",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281fd7k9",
+      "siswaNis": "3117728447",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A179090769828190177",
+      "siswaNis": "3119546087",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A17909076982816bb09",
+      "siswaNis": "3121903029",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A17909076982812i15w",
+      "siswaNis": "3124455101",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281n52z9",
+      "siswaNis": "0119021945",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281q4ibz",
+      "siswaNis": "0108758311",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281i5ybt",
+      "siswaNis": "0119699209",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A179090769828116cnc",
+      "siswaNis": "0113642480",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909076982814xnfe",
+      "siswaNis": "0127934950",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281dqfb6",
+      "siswaNis": "0117376630",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281fgjjc",
+      "siswaNis": "0122042766",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281f1684",
+      "siswaNis": "0119646502",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281ulqpm",
+      "siswaNis": "0112251694",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A1790907698281e41zt",
+      "siswaNis": "0122331499",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790907698281gan19",
+      "siswaNis": "0104626771",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "S"
+    },
+    {
+      "id": "A1790907698281veizh",
+      "siswaNis": "0119483606",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909076982813d7nb",
+      "siswaNis": "0109498466",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "H"
+    },
+    {
+      "id": "A17909076982818xq0g",
+      "siswaNis": "0128092329",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-02",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423a5jbg",
+      "siswaNis": "114696566",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423qyolh",
+      "siswaNis": "3103435266",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423r33yl",
+      "siswaNis": "3112267565",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A17909865024236ukov",
+      "siswaNis": "3117738278",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "H"
+    },
+    {
+      "id": "A17909865024235iz27",
+      "siswaNis": "0122331499",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "H"
+    },
+    {
+      "id": "A1790986502423ydnlo",
+      "siswaNis": "0111497874",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "H"
+    },
+    {
+      "id": "A1790986502423la0gk",
+      "siswaNis": "0115586860",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423l6gq3",
+      "siswaNis": "0119392393",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423qve90",
+      "siswaNis": "0112139795",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1790986502423prl80",
+      "siswaNis": "0114800537",
+      "mapelId": "M01",
+      "kelasId": "K03",
+      "tanggal": "2026-10-03",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854g3qqm",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854681cy",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854su6e1",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854eo16j",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A17913305518549ckkr",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854woo8x",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854hlm85",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A17913305518549w8h3",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854g2ffk",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854j9ngo",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854czcso",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854warqa",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518544ipdy",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518543fqpn",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518541nfl4",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A179133055185400nw6",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854fozlq",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854ijrcv",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "I"
+    },
+    {
+      "id": "A17913305518542uj4g",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518546xwuf",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518549yfi7",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854do43c",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854psibx",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854596c4",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854i2pey",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854b83f2",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A17913305518548cg3r",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854ug3tx",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791330551854pilr7",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854r8672",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "H"
+    },
+    {
+      "id": "A1791330551854twwau",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-06",
+      "status": "A"
+    },
+    {
+      "id": "A1791349591641do54q",
+      "siswaNis": "0",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641a7veo",
+      "siswaNis": "82934",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A179134959164190m8z",
+      "siswaNis": "183866",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641s4d15",
+      "siswaNis": "764448",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641636pq",
+      "siswaNis": "95385422",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A17913495916419g6sl",
+      "siswaNis": "101752658",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A17913495916414olao",
+      "siswaNis": "101912599",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "S"
+    },
+    {
+      "id": "A1791349591641ty75z",
+      "siswaNis": "105760799",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641vopgm",
+      "siswaNis": "109929275",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "A"
+    },
+    {
+      "id": "A1791349591641fy5iw",
+      "siswaNis": "111523014",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A179134959164162xsz",
+      "siswaNis": "112430094",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A17913495916413zya9",
+      "siswaNis": "114786704",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "A"
+    },
+    {
+      "id": "A1791349591641lsuwl",
+      "siswaNis": "115522825",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "A"
+    },
+    {
+      "id": "A1791349591641edxsn",
+      "siswaNis": "117314930",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641ipb5w",
+      "siswaNis": "117390031",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641eynf9",
+      "siswaNis": "117496473",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A17913495916413cst6",
+      "siswaNis": "118695600",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641rwimv",
+      "siswaNis": "312940949",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641wrbka",
+      "siswaNis": "3117060814",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791349591641dstna",
+      "siswaNis": "5205082903",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-07",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367358fasrf",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359imq12",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A17915053673590272l",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A17915053673596xyxq",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359mfr11",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359ftg1c",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359y9vlt",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359ict44",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359egcff",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359qorau",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359arb72",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359nzby8",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359ifvjh",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359oumbe",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359ui8cw",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359aisw4",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359k2x85",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359tdryz",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359zudgp",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359t45ph",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359qu9h4",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359hp9qq",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359ss5x0",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359dnkcp",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359qkoo8",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359t583a",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A17915053673593zl4k",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A17915053673591fb3d",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359hzh9i",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A1791505367359tbloq",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A17915053673593zv36",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359ufjf7",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359lc0lp",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "A"
+    },
+    {
+      "id": "A1791505367359gjt6c",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-09",
+      "status": "H"
+    },
+    {
+      "id": "A17919365586177w21l",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617n0cmt",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617w4bsj",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617bogz8",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A17919365586176ixe4",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A17919365586175d5xm",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617uzxg5",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617svf7s",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A17919365586170j9qz",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617jnvbk",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617snmxf",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617au9i2",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617xd49z",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617605za",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617ogs1q",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617j54sc",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617ym4zh",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617i4b8p",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617vxxke",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617tkapg",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617jb0dg",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A17919365586173t0c4",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617kx8w1",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617lmjvg",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617nlxop",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617lobny",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A1791936558617riexp",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617tnt1c",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "A"
+    },
+    {
+      "id": "A1791936558617x0nvw",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A17919365586175o2vx",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A17919365586178ukvo",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-14",
+      "status": "H"
+    },
+    {
+      "id": "A17925407127198y56h",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719ixdt7",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719clh6m",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719w6e0a",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719ayw27",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719f1g5l",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719ksodp",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A17925407127192vdna",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719fk1s0",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719tqzvf",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A179254071271973eng",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719nkx0c",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A17925407127194xj5u",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719htuyf",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719482gj",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719anxi8",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A17925407127195upgh",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A17925407127195akc7",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A17925407127195sh76",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A17925407127191gq9v",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719f5z6b",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719yfe8z",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719ikuih",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719q54ct",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A17925407127191k5mq",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792540712719r4ack",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719xxab1",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712719fsg5k",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712720do4r4",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712720mbhcs",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "H"
+    },
+    {
+      "id": "A1792540712720oskfc",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-10-20",
+      "status": "A"
+    },
+    {
+      "id": "A1792552314366jy58h",
+      "siswaNis": "3117738278",
+      "mapelId": "M02",
+      "kelasId": "K03",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792552314366yqrc5",
+      "siswaNis": "0122331499",
+      "mapelId": "M02",
+      "kelasId": "K03",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792552314366fz50w",
+      "siswaNis": "0111497874",
+      "mapelId": "M02",
+      "kelasId": "K03",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792552314366xbmtt",
+      "siswaNis": "0119392393",
+      "mapelId": "M02",
+      "kelasId": "K03",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372ap1a3",
+      "siswaNis": "0",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372ngovi",
+      "siswaNis": "82934",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372cv2t1",
+      "siswaNis": "183866",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372gugis",
+      "siswaNis": "764448",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372vovv8",
+      "siswaNis": "95385422",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356372rv59s",
+      "siswaNis": "101752658",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "A"
+    },
+    {
+      "id": "A1792559356372z417u",
+      "siswaNis": "101912599",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "I"
+    },
+    {
+      "id": "A17925593563724p21c",
+      "siswaNis": "105760799",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A17925593563722t00s",
+      "siswaNis": "109929275",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373q3l44",
+      "siswaNis": "111523014",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373fjnnt",
+      "siswaNis": "112430094",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373gjbux",
+      "siswaNis": "114786704",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A17925593563733ttsg",
+      "siswaNis": "115522825",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373xlzwd",
+      "siswaNis": "117314930",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "S"
+    },
+    {
+      "id": "A1792559356373n9b5d",
+      "siswaNis": "117390031",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373vfpnd",
+      "siswaNis": "117496473",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373hutnu",
+      "siswaNis": "118695600",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A17925593563730yu6u",
+      "siswaNis": "312940949",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373ry6xb",
+      "siswaNis": "3117060814",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "H"
+    },
+    {
+      "id": "A1792559356373aczzb",
+      "siswaNis": "5205082903",
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "tanggal": "2026-10-21",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103oio7s",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103d4hdp",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103a5v7j",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103a4axd",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103g8f7y",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103a3jvi",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103v5k80",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103mst61",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A17927191161030d9g3",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103cq4vv",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103cie4c",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103vahez",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103w01fn",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103zeih5",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103yvhfk",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103fcbjf",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A17927191161032w7pf",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103lyk1c",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103dc996",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103ihfyc",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103dldev",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103f7512",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103tx3ms",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103eat6o",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103lnga6",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103d1cwl",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A17927191161039u14e",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A17927191161030qa1m",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A179271911610355pbb",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103qst7e",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792719116103i4anw",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103eurpy",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103ahax8",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792719116103x0x08",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716g6lb8",
+      "siswaNis": "104518109",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716041du",
+      "siswaNis": "104704757",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716gvx0t",
+      "siswaNis": "104859308",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716l20tt",
+      "siswaNis": "108424077",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716kggut",
+      "siswaNis": "113014576",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716kvzdw",
+      "siswaNis": "119021127",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "S"
+    },
+    {
+      "id": "A1792722661716t7wpd",
+      "siswaNis": "119609158",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716pgrr9",
+      "siswaNis": "1125587887",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716h2vsz",
+      "siswaNis": "3103146008",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716pz24w",
+      "siswaNis": "3103649460",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716drv5j",
+      "siswaNis": "3104453600",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716pz661",
+      "siswaNis": "3111145892",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "S"
+    },
+    {
+      "id": "A1792722661716fiinj",
+      "siswaNis": "3111543096",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716hkg6e",
+      "siswaNis": "3112451994",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A17927226617165seg9",
+      "siswaNis": "3117728447",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716esrte",
+      "siswaNis": "3119546087",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716tm7g7",
+      "siswaNis": "3121903029",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716bo1tk",
+      "siswaNis": "3124455101",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716plofv",
+      "siswaNis": "0119021945",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A17927226617160e5gn",
+      "siswaNis": "0108758311",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716oq4fx",
+      "siswaNis": "0119699209",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716lqxm2",
+      "siswaNis": "0113642480",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716ih20v",
+      "siswaNis": "0127934950",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716mlm2t",
+      "siswaNis": "0117376630",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716ehaju",
+      "siswaNis": "0122042766",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A1792722661716q0vmy",
+      "siswaNis": "0119646502",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1792722661716goape",
+      "siswaNis": "0112251694",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A17927226617163iah6",
+      "siswaNis": "0104626771",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A17927226617164c45v",
+      "siswaNis": "0119483606",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "H"
+    },
+    {
+      "id": "A17927226617163x2e8",
+      "siswaNis": "0109498466",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "S"
+    },
+    {
+      "id": "A1792722661716p1koe",
+      "siswaNis": "0128092329",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-10-23",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437zigq8",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437jm9aw",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437vmh8m",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437lzunj",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A17937501344371emzl",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A17937501344371hkwd",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A179375013443783f2v",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437hk089",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437t77n1",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437k46on",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437f0g1o",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437d6g2d",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437g8c3v",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437us716",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437od9l8",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A17937501344377f1oz",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437zpjft",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437jcfhq",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437v8g1y",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A179375013443730o4a",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437v8qar",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437313by",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437izrz7",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437xz4hb",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437x6e6i",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134437vwofp",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A17937501344370x3z6",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437un94k",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A17937501344378fnlq",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793750134437tve7c",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "H"
+    },
+    {
+      "id": "A1793750134438ynycs",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-03",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427550rrcpl",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939274275511wtqk",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939274275517l4fe",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551zda09",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551vzupu",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551qxu3y",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551kq8gr",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551693xg",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551f7291",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939274275519qg08",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551hjsts",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939274275519x8z7",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551bpn55",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551v26jj",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551n98u1",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A179392742755143167",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551duyy7",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551kujza",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551yli3g",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551bkgpc",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939274275516dwsj",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551tihwh",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939274275511yft1",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939274275512a3hj",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551ngf9v",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551v2bzd",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939274275513nhpw",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793927427551sed1x",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A179392742755179cla",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551yjlfv",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939274275516dggu",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551ll0b4",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551rkkqt",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793927427551zejto",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793931121956rlxvt",
+      "siswaNis": "104518109",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956xph8p",
+      "siswaNis": "104704757",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956f7dmf",
+      "siswaNis": "104859308",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956oe96o",
+      "siswaNis": "108424077",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956q1t4s",
+      "siswaNis": "113014576",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956gqefx",
+      "siswaNis": "119021127",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956wf38h",
+      "siswaNis": "119609158",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956kq0n6",
+      "siswaNis": "1125587887",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A179393112195691g2q",
+      "siswaNis": "3080085554",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939311219564biu2",
+      "siswaNis": "3103146008",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956goqmr",
+      "siswaNis": "3103649460",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956q8wyh",
+      "siswaNis": "3104453600",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956hhqj4",
+      "siswaNis": "3111145892",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956f3zed",
+      "siswaNis": "3111543096",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939311219561m9hq",
+      "siswaNis": "3112451994",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956kvltw",
+      "siswaNis": "3117728447",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956w41u7",
+      "siswaNis": "3119546087",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956hkjk6",
+      "siswaNis": "3121903029",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956p9hdx",
+      "siswaNis": "3124455101",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956a4xbl",
+      "siswaNis": "0119021945",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956yg7sl",
+      "siswaNis": "0108758311",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A17939311219562pz1s",
+      "siswaNis": "0119699209",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956cd42q",
+      "siswaNis": "0113642480",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793931121956daeem",
+      "siswaNis": "0127934950",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956hjdyi",
+      "siswaNis": "0117376630",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956e8vtw",
+      "siswaNis": "0122042766",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939311219564ljkx",
+      "siswaNis": "0119646502",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956ospyb",
+      "siswaNis": "0112251694",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793931121956pb2vw",
+      "siswaNis": "0104626771",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A1793931121956g7yb2",
+      "siswaNis": "0119483606",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "H"
+    },
+    {
+      "id": "A17939311219561z3e7",
+      "siswaNis": "0109498466",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1793931121956zkjfy",
+      "siswaNis": "0128092329",
+      "mapelId": "M01",
+      "kelasId": "K01",
+      "tanggal": "2026-11-06",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785esbtj",
+      "siswaNis": "83646",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785bn4t7",
+      "siswaNis": "119300185",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A17945305127851y4ba",
+      "siswaNis": "3110113834",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785y2n2x",
+      "siswaNis": "3122799410",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785adzg4",
+      "siswaNis": "3129964434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785phg7g",
+      "siswaNis": "0117847661",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785landu",
+      "siswaNis": "0104242802",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785uz86o",
+      "siswaNis": "0118245213",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785va21c",
+      "siswaNis": "0103212831",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A17945305127855tk8d",
+      "siswaNis": "0112835434",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785283wf",
+      "siswaNis": "0118820966",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785tnmsi",
+      "siswaNis": "0117097002",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A179453051278533kju",
+      "siswaNis": "0106530017",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785x2dmc",
+      "siswaNis": "0128129502",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A17945305127854qbry",
+      "siswaNis": "0109213850",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785fdjiq",
+      "siswaNis": "0104371788",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A17945305127855kvb3",
+      "siswaNis": "0111848206",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785piy5s",
+      "siswaNis": "0118102441",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A179453051278539ofx",
+      "siswaNis": "0105987837",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A17945305127853c9vt",
+      "siswaNis": "0105817379",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785m67hn",
+      "siswaNis": "0104079568",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785pqm5p",
+      "siswaNis": "0126719344",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785j8dfk",
+      "siswaNis": "0117868573",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785nj6o7",
+      "siswaNis": "0122696491",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785pckcc",
+      "siswaNis": "0102788177",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785st48u",
+      "siswaNis": "0113344565",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785klz7n",
+      "siswaNis": "0028140719",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785febs0",
+      "siswaNis": "0103813902",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785ccr12",
+      "siswaNis": "0101722947",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785m2m7m",
+      "siswaNis": "0114713426",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794530512785j2k82",
+      "siswaNis": "0119783208",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A17945305127857ybu3",
+      "siswaNis": "0125318971",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A17945305127856blyu",
+      "siswaNis": "0113746485",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "A"
+    },
+    {
+      "id": "A1794530512785ld7yu",
+      "siswaNis": "0112576678",
+      "mapelId": "M02",
+      "kelasId": "K05",
+      "tanggal": "2026-11-13",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033eigyn",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033zna6w",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033wayhg",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033fh8jq",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033lbn8a",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A179496033803367xu3",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033m88i5",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033nmpht",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A17949603380336471q",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A17949603380331q1d2",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033j8enh",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033jjybj",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A17949603380335isp0",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033bnsap",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A17949603380336q1z8",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033d66z1",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033dt9qi",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033pd3ib",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A17949603380335obe7",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033lfcdr",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033pdjua",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033l0nh1",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033j6sbn",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033u0bwi",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338033mqos4",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338033prneh",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338034ebxtg",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338034904mp",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1794960338034do2kr",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338034u09hn",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "H"
+    },
+    {
+      "id": "A1794960338034ze1w7",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-11-18",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446hiz82",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446cwht1",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614463zz9g",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614465z93b",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614462gzod",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446oeq7p",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446279fd",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446605on",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446sd487",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446s81ic",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446vq0yf",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446hm6mq",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A179617276144658hmp",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446s83u8",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446s7jb5",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A179617276144669b2s",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446ip1uw",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614466zm1k",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446170rm",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446x0qdy",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446mm95z",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446x9o0x",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446ngykd",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614462h1as",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A179617276144631abf",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A1796172761446rxghp",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A179617276144684bip",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446kgg80",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    },
+    {
+      "id": "A17961727614465oev4",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446q5oy0",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "H"
+    },
+    {
+      "id": "A1796172761446f44av",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-02",
+      "status": "A"
+    }
+  ],
   "nilaiPersonal": [],
   "pengaturan": {
+    "kkm": "70",
+    "bobotTugas": "70",
+    "bobotKuis": "30",
     "namaInstitusi": "SMKN 2 Dompu",
-    "namaGuru": "Guru",
-    "kkm": 75,
-    "bobotTugas": 40,
-    "bobotKuis": 40,
+    "namaGuru": "Fauzi Akbar",
+    "ghToken": "",
     "ghUser": "",
     "ghRepo": "",
-    "ghPath": "",
-    "ghToken": ""
-  }
+    "ghPath": ""
+  },
+  "nilaiManual": [
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "118695600",
+      "tugas": "75",
+      "kuis": "49",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "114786704",
+      "tugas": "",
+      "kuis": "43",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "0",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "3117060814",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "109929275",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "5205082903",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "105760799",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "115522825",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "117496473",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "101752658",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "117390031",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "101912599",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "312940949",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "117314930",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "112430094",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "95385422",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "111523014",
+      "tugas": "75",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "183866",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "82934",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K02",
+      "siswaNis": "764448",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    }
+  ]
 }
