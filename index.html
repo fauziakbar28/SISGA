@@ -629,49 +629,78 @@ function loadRekap() {
   const mapel = db.mapel.find(m => m.id === mapelId);
   const siswaList = db.siswa.filter(s => mapel.kelasIds.includes(s.kelasId));
   
-  // Hitung rata-rata otomatis dari DB
   const rekap = siswaList.map(s => {
+    // Nilai Tugas otomatis
     const ntSiswa = db.nilaiTugas.filter(n => n.siswaNis === s.nis);
     const avgTugasOtomatis = ntSiswa.length > 0 ? ntSiswa.reduce((a,b) => a + (parseFloat(b.nilai)||0), 0) / ntSiswa.length : 0;
     
+    // Nilai Kuis otomatis
     const nkSiswa = db.nilaiKuis.filter(n => n.siswaNis === s.nis);
     const avgKuisOtomatis = nkSiswa.length > 0 ? nkSiswa.reduce((a,b) => a + (parseFloat(b.nilai)||0), 0) / nkSiswa.length : 0;
 
-    // Cek apakah ada nilai manual yang sudah disimpan
+    // Cek nilai manual yang sudah disimpan
     const manualRecord = db.nilaiManual?.find(n => n.mapelId === mapelId && n.siswaNis === s.nis);
     const finalTugas = manualRecord && manualRecord.tugas !== '' ? parseFloat(manualRecord.tugas) : Math.round(avgTugasOtomatis);
     const finalKuis = manualRecord && manualRecord.kuis !== '' ? parseFloat(manualRecord.kuis) : Math.round(avgKuisOtomatis);
     const personal = manualRecord ? (parseFloat(manualRecord.personal) || 0) : 0;
 
-    // Rumus: ((Tugas * Bobot) + (Kuis * Bobot)) / Total Bobot Akademik + Personal
+    // 🆕 Hitung Kehadiran dari data Absen
+    const absenSiswa = db.absen.filter(a => a.siswaNis === s.nis && a.mapelId === mapelId);
+    const H = absenSiswa.filter(a => a.status === 'H').length;
+    const S = absenSiswa.filter(a => a.status === 'S').length;
+    const I = absenSiswa.filter(a => a.status === 'I').length;
+    const A = absenSiswa.filter(a => a.status === 'A').length;
+    const totalAbsen = H + S + I + A;
+    const kehadiran = totalAbsen > 0 ? Math.round(((H + 0.5*S + 0.5*I) / totalAbsen * 100) * 10) / 10 : 0;
+
+    // Rumus Nilai Akhir
     const bTugas = parseFloat(db.pengaturan.bobotTugas) || 40;
     const bKuis = parseFloat(db.pengaturan.bobotKuis) || 40;
     const totalBobotAkademik = bTugas + bKuis;
     const nilaiAkademik = totalBobotAkademik > 0 ? ((finalTugas * bTugas) + (finalKuis * bKuis)) / totalBobotAkademik : 0;
-    const nilaiAkhir = Math.round(nilaiAkademik + personal); // Personal mendongkrak langsung
+    const nilaiAkhir = Math.round(nilaiAkademik + personal);
 
     return { 
       nis:s.nis, nama:s.nama, 
       tugas: finalTugas || '', kuis: finalKuis || '', personal: personal,
+      H, S, I, A, kehadiran,
       nilaiAkhir: isNaN(nilaiAkhir) ? 0 : nilaiAkhir, 
       status: (isNaN(nilaiAkhir) ? 0 : nilaiAkhir) >= parseFloat(db.pengaturan.kkm) ? 'LULUS' : 'REMEDI' 
     };
   });
 
   el.innerHTML = `<div style="overflow-x:auto"><table>
-      <thead><tr><th>Nama</th><th>Nilai Tugas</th><th>Nilai Kuis</th><th>Personal (0-20)</th><th>Nilai Akhir</th><th>Status</th></tr></thead>
-      <tbody>${rekap.map(s => `
+      <thead><tr>
+        <th>Nama</th>
+        <th>Nilai Tugas</th>
+        <th>Nilai Kuis</th>
+        <th>Personal (0-20)</th>
+        <th style="text-align:center;color:var(--green)">H</th>
+        <th style="text-align:center;color:var(--yellow)">S</th>
+        <th style="text-align:center;color:var(--blue)">I</th>
+        <th style="text-align:center;color:var(--red)">A</th>
+        <th>% Hadir</th>
+        <th>Nilai Akhir</th>
+        <th>Status</th>
+      </tr></thead>
+      <tbody>${rekap.map(s => {
+        const kelasKehadiran = s.kehadiran >= 80 ? 'kehadiran-high' : s.kehadiran >= 60 ? 'kehadiran-mid' : 'kehadiran-low';
+        return `
         <tr>
           <td><b>${esc(s.nama)}</b><div style="font-size:9px;color:#64748b">${esc(s.nis)}</div></td>
           <td><input type="number" class="rekap-input" id="rt_${s.nis}" value="${s.tugas}" placeholder="Auto"></td>
           <td><input type="number" class="rekap-input" id="rk_${s.nis}" value="${s.kuis}" placeholder="Auto"></td>
           <td><input type="number" class="rekap-input" id="rp_${s.nis}" value="${s.personal}" placeholder="0" max="20" style="border-color:var(--purple);color:var(--purple)"></td>
+          <td style="text-align:center;color:var(--green);font-weight:700">${s.H}</td>
+          <td style="text-align:center;color:var(--yellow);font-weight:700">${s.S}</td>
+          <td style="text-align:center;color:var(--blue);font-weight:700">${s.I}</td>
+          <td style="text-align:center;color:var(--red);font-weight:700">${s.A}</td>
+          <td style="text-align:center" class="${kelasKehadiran}"><b>${s.kehadiran}%</b></td>
           <td style="font-weight:800;font-size:14px" id="ra_${s.nis}">${s.nilaiAkhir}</td>
           <td><span class="badge ${s.status==='LULUS'?'badge-success':'badge-danger'}">${s.status}</span></td>
         </tr>
-      `).join('')}</tbody></table></div>`;
+      `}).join('')}</tbody></table></div>`;
 }
-
 function saveRekapManual() {
   const mapelId = document.getElementById('rMapel').value;
   if (!mapelId) return toast('Pilih mapel dulu', 'error');
