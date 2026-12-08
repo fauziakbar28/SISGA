@@ -836,6 +836,18 @@
       "deskripsi": "Gunakan chatgpt untuk membuat banner iklan kulidompu.vercel.app lalu banner tersebut diposting di akun tiktok masing2. Setelah itu follow akun tiktok @kmbali1.com",
       "deadline": "2026-10-24",
       "bobot": "20"
+    },
+    {
+      "id": "T1796697802295cr3h8",
+      "mapelId": "M01",
+      "judul": "Praktek Ujian PJBL",
+      "deadline": "2026-12-10"
+    },
+    {
+      "id": "T1796697866981lgkdv",
+      "mapelId": "M03",
+      "judul": "Paktek ujian PJBL",
+      "deadline": "2026-12-10"
     }
   ],
   "nilaiTugas": [
@@ -7424,6 +7436,254 @@
       "kelasId": "K07",
       "tanggal": "2026-12-02",
       "status": "A"
+    },
+    {
+      "id": "A1796697656859hgfne",
+      "siswaNis": "1941",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
+    },
+    {
+      "id": "A1796697656859zbljm",
+      "siswaNis": "1951",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
+    },
+    {
+      "id": "A1796697656859f8z4f",
+      "siswaNis": "2010",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859uudr7",
+      "siswaNis": "2011",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859dy5fg",
+      "siswaNis": "2012",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859ohfkr",
+      "siswaNis": "2013",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859gdwd8",
+      "siswaNis": "2014",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568592cy85",
+      "siswaNis": "2015",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859fug75",
+      "siswaNis": "2016",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859h1w5r",
+      "siswaNis": "2017",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859hyt5i",
+      "siswaNis": "2018",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859v24yj",
+      "siswaNis": "2019",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A179669765685956hno",
+      "siswaNis": "2020",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859uzgp2",
+      "siswaNis": "2021",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568598w3xv",
+      "siswaNis": "2022",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568592p2et",
+      "siswaNis": "2023",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
+    },
+    {
+      "id": "A1796697656859w3q34",
+      "siswaNis": "2024",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
+    },
+    {
+      "id": "A1796697656859fvb7s",
+      "siswaNis": "2025",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859nznus",
+      "siswaNis": "2026",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859cytsr",
+      "siswaNis": "2027",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
+    },
+    {
+      "id": "A1796697656859xdow3",
+      "siswaNis": "2028",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859h8bhk",
+      "siswaNis": "2029",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859q9s78",
+      "siswaNis": "2030",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859jikx2",
+      "siswaNis": "2031",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568592cwen",
+      "siswaNis": "2032",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568596lj4g",
+      "siswaNis": "2033",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859yafb5",
+      "siswaNis": "2034",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859kvdhu",
+      "siswaNis": "2035",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A17966976568591wign",
+      "siswaNis": "2037",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859xdgcg",
+      "siswaNis": "2038",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "H"
+    },
+    {
+      "id": "A1796697656859g31ji",
+      "siswaNis": "2114",
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "tanggal": "2026-12-08",
+      "status": "A"
     }
   ],
   "nilaiPersonal": [],
@@ -7597,6 +7857,254 @@
       "siswaNis": "764448",
       "tugas": "",
       "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2011",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2012",
+      "tugas": "80",
+      "kuis": "50",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2013",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2014",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2015",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "15"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2016",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "15"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2114",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2017",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2018",
+      "tugas": "71",
+      "kuis": "20",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2019",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "15"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2020",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2021",
+      "tugas": "72",
+      "kuis": "20",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2022",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2023",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2024",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2025",
+      "tugas": "75",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2026",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2027",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2028",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2029",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2030",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2031",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2032",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2033",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2034",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2035",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2037",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2038",
+      "tugas": "70",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "1941",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "1951",
+      "tugas": "",
+      "kuis": "20",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2010",
+      "tugas": "",
+      "kuis": "20",
       "personal": "0"
     }
   ]
