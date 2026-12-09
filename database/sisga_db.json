@@ -774,6 +774,11 @@
       "nis": "764448",
       "nama": "Yuni Sara",
       "kelasId": "K02"
+    },
+    {
+      "nis": "9889",
+      "nama": "JUNARI ANGGRIANI",
+      "kelasId": "K04"
     }
   ],
   "mapel": [
@@ -7641,7 +7646,7 @@
       "mapelId": "M01",
       "kelasId": "K01",
       "siswaNis": "3119546087",
-      "tugas": "",
+      "tugas": "70",
       "kuis": "56",
       "personal": "0"
     },
@@ -7801,7 +7806,7 @@
       "mapelId": "M01",
       "kelasId": "K01",
       "siswaNis": "3111145892",
-      "tugas": "",
+      "tugas": "70",
       "kuis": "100",
       "personal": "13"
     },
@@ -8137,8 +8142,8 @@
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0112669003",
-      "tugas": "",
-      "kuis": "",
+      "tugas": "70",
+      "kuis": "58",
       "personal": "20"
     },
     {
@@ -8146,63 +8151,71 @@
       "kelasId": "K04",
       "siswaNis": "0114928795",
       "tugas": "",
-      "kuis": "",
+      "kuis": "41",
       "personal": "0"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "3124851941",
-      "tugas": "",
-      "kuis": "",
+      "tugas": "70",
+      "kuis": "68",
       "personal": "20"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0156388447",
-      "tugas": "",
-      "kuis": "",
+      "tugas": "70",
+      "kuis": "39",
       "personal": "20"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0115311675",
-      "tugas": "",
-      "kuis": "",
+      "tugas": "70",
+      "kuis": "37",
       "personal": "20"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0121307483",
-      "tugas": "",
-      "kuis": "",
-      "personal": "0"
+      "tugas": "70",
+      "kuis": "42",
+      "personal": "10"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0001",
       "tugas": "",
-      "kuis": "",
+      "kuis": "36",
       "personal": "0"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0003",
-      "tugas": "",
-      "kuis": "",
-      "personal": "0"
+      "tugas": "70",
+      "kuis": "34",
+      "personal": "13"
     },
     {
       "mapelId": "M02",
       "kelasId": "K04",
       "siswaNis": "0004",
       "tugas": "",
-      "kuis": "",
+      "kuis": "50",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "siswaNis": "9889",
+      "tugas": "",
+      "kuis": "27",
       "personal": "0"
     }
   ]
