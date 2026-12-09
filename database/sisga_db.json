@@ -223,7 +223,7 @@
     {
       "nis": "3117738278",
       "nama": "Gilang Muslimin",
-      "kelasId": "K03"
+      "kelasId": "K09"
     },
     {
       "nis": "0115586860",
@@ -774,6 +774,16 @@
       "nis": "764448",
       "nama": "Yuni Sara",
       "kelasId": "K02"
+    },
+    {
+      "nis": "00087",
+      "nama": "JUNARI ANGGRIANI",
+      "kelasId": "K04"
+    },
+    {
+      "nis": "0897",
+      "nama": "M. RIDWAN",
+      "kelasId": "K09"
     }
   ],
   "mapel": [
@@ -7497,7 +7507,7 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "105760799",
-      "tugas": "",
+      "tugas": "70",
       "kuis": "46",
       "personal": "16"
     },
@@ -7505,7 +7515,7 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "115522825",
-      "tugas": "80",
+      "tugas": "90",
       "kuis": "48",
       "personal": "7"
     },
@@ -7521,7 +7531,7 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "101752658",
-      "tugas": "",
+      "tugas": "75",
       "kuis": "49",
       "personal": "7"
     },
@@ -7537,7 +7547,7 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "101912599",
-      "tugas": "",
+      "tugas": "72",
       "kuis": "49",
       "personal": "7"
     },
@@ -7545,7 +7555,7 @@
       "mapelId": "M01",
       "kelasId": "K02",
       "siswaNis": "312940949",
-      "tugas": "100",
+      "tugas": "72",
       "kuis": "90",
       "personal": "20"
     },
@@ -7833,7 +7843,7 @@
       "mapelId": "M01",
       "kelasId": "K01",
       "siswaNis": "3117728447",
-      "tugas": "70",
+      "tugas": "",
       "kuis": "65",
       "personal": "15"
     },
@@ -7863,275 +7873,171 @@
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0117847661",
-      "tugas": "70",
-      "kuis": "49",
-      "personal": "20"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0104242802",
-      "tugas": "70",
-      "kuis": "37",
-      "personal": "18"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0118245213",
+      "kelasId": "K04",
+      "siswaNis": "0112669003",
       "tugas": "70",
       "kuis": "58",
-      "personal": "14"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0103212831",
-      "tugas": "",
-      "kuis": "76",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "3129964434",
-      "tugas": "70",
-      "kuis": "28",
       "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0112835434",
-      "tugas": "70",
-      "kuis": "78",
-      "personal": "7"
+      "kelasId": "K04",
+      "siswaNis": "0114928795",
+      "tugas": "",
+      "kuis": "41",
+      "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0118820966",
+      "kelasId": "K04",
+      "siswaNis": "3124851941",
       "tugas": "70",
       "kuis": "68",
       "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0117097002",
-      "tugas": "",
-      "kuis": "47",
-      "personal": "5"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0106530017",
-      "tugas": "70",
-      "kuis": "26",
+      "kelasId": "K04",
+      "siswaNis": "0156388447",
+      "tugas": "80",
+      "kuis": "39",
       "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0128129502",
-      "tugas": "70",
-      "kuis": "96",
-      "personal": "13"
+      "kelasId": "K04",
+      "siswaNis": "0115311675",
+      "tugas": "",
+      "kuis": "37",
+      "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0109213850",
-      "tugas": "",
+      "kelasId": "K04",
+      "siswaNis": "0121307483",
+      "tugas": "70",
       "kuis": "42",
-      "personal": "15"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0104371788",
-      "tugas": "70",
-      "kuis": "55",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0111848206",
-      "tugas": "",
-      "kuis": "",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0118102441",
-      "tugas": "70",
-      "kuis": "95",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "119300185",
-      "tugas": "",
-      "kuis": "",
-      "personal": "5"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0105987837",
-      "tugas": "",
-      "kuis": "66",
-      "personal": "7"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0105817379",
-      "tugas": "70",
-      "kuis": "95",
       "personal": "20"
     },
     {
       "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "3110113834",
+      "kelasId": "K04",
+      "siswaNis": "0001",
+      "tugas": "",
+      "kuis": "36",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "siswaNis": "0003",
+      "tugas": "70",
+      "kuis": "34",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "siswaNis": "0004",
+      "tugas": "",
+      "kuis": "50",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M02",
+      "kelasId": "K04",
+      "siswaNis": "00087",
       "tugas": "",
       "kuis": "27",
-      "personal": "15"
+      "personal": "20"
     },
     {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0104079568",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "3117738278",
       "tugas": "",
-      "kuis": "45",
-      "personal": "15"
+      "kuis": "80",
+      "personal": "0"
     },
     {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0126719344",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "010",
       "tugas": "70",
+      "kuis": "31",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0988",
+      "tugas": "",
+      "kuis": "53",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0909",
+      "tugas": "",
       "kuis": "95",
       "personal": "0"
     },
     {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0117868573",
-      "tugas": "",
-      "kuis": "67",
-      "personal": "20"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0122696491",
-      "tugas": "",
-      "kuis": "",
-      "personal": "3"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0102788177",
-      "tugas": "",
-      "kuis": "36",
-      "personal": "7"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0113344565",
-      "tugas": "",
-      "kuis": "98",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0028140719",
-      "tugas": "",
-      "kuis": "44",
-      "personal": "10"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0103813902",
-      "tugas": "70",
-      "kuis": "55",
-      "personal": "18"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0101722947",
-      "tugas": "70",
-      "kuis": "70",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0114713426",
-      "tugas": "70",
-      "kuis": "55",
-      "personal": "15"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0119783208",
-      "tugas": "",
-      "kuis": "62",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "3122799410",
-      "tugas": "",
-      "kuis": "58",
-      "personal": "20"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0125318971",
-      "tugas": "70",
-      "kuis": "73",
-      "personal": "15"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0113746485",
-      "tugas": "",
-      "kuis": "67",
-      "personal": "13"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "0112576678",
-      "tugas": "",
-      "kuis": "65",
-      "personal": "18"
-    },
-    {
-      "mapelId": "M02",
-      "kelasId": "K05",
-      "siswaNis": "83646",
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "8788",
       "tugas": "",
       "kuis": "95",
-      "personal": "12"
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0999",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "7777",
+      "tugas": "70",
+      "kuis": "99",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "7772",
+      "tugas": "70",
+      "kuis": "63",
+      "personal": "5"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "8787",
+      "tugas": "",
+      "kuis": "53",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "6666",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0897",
+      "tugas": "",
+      "kuis": "91",
+      "personal": "0"
     }
   ]
 }
