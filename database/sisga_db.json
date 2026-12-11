@@ -223,7 +223,7 @@
     {
       "nis": "3117738278",
       "nama": "Gilang Muslimin",
-      "kelasId": "K03"
+      "kelasId": "K09"
     },
     {
       "nis": "0115586860",
@@ -779,6 +779,11 @@
       "nis": "9889",
       "nama": "JUNARI ANGGRIANI",
       "kelasId": "K04"
+    },
+    {
+      "nis": "12221",
+      "nama": "Ridwan",
+      "kelasId": "K09"
     }
   ],
   "mapel": [
@@ -8217,6 +8222,94 @@
       "tugas": "",
       "kuis": "27",
       "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "010",
+      "tugas": "70",
+      "kuis": "30",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0988",
+      "tugas": "",
+      "kuis": "53",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0909",
+      "tugas": "",
+      "kuis": "95",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "8788",
+      "tugas": "",
+      "kuis": "95",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "0999",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "7777",
+      "tugas": "70",
+      "kuis": "99",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "7772",
+      "tugas": "70",
+      "kuis": "63",
+      "personal": "3"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "8787",
+      "tugas": "",
+      "kuis": "53",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "6666",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "12221",
+      "tugas": "70",
+      "kuis": "91",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M01",
+      "kelasId": "K09",
+      "siswaNis": "3117738278",
+      "tugas": "70",
+      "kuis": "80",
+      "personal": "10"
     }
   ]
 }
