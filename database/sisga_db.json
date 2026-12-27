@@ -1036,56 +1036,7 @@
       "jawabanUrl": ""
     }
   ],
-  "kuis": [
-    {
-      "id": "K17883859117202rexc",
-      "mapelId": "M02",
-      "judul": "Berpikir Komputasional",
-      "durasi": "30",
-      "bobot": "20",
-      "soal": [
-        {
-          "tipe": "esai",
-          "pertanyaan": "Uraikan dengan bahasa Anda sendiri apa yang dimaksud dengan berpikir komputasional! Mengapa kemampuan tersebut penting dalam kehidupan sehari-hari, meskipun seseorang tidak bekerja sebagai programmer?",
-          "jawabanIdeal": "Pengertian berpikir komputasional\nBerpikir komputasional adalah cara berpikir untuk memecahkan masalah secara logis, sistematis, dan terstruktur, sehingga solusi dapat dilakukan oleh manusia maupun komputer. Kemampuan ini penting karena dapat membantu menyelesaikan berbagai masalah sehari-hari dengan lebih efektif dan teratur."
-        },
-        {
-          "tipe": "esai",
-          "pertanyaan": "Buatkan contoh kasus sederhana yang kamu hadapi sehari - hari lalu buat penyelesaiannya dengan konsep berpikir komputasional. ",
-          "jawabanIdeal": ""
-        },
-        {
-          "tipe": "esai",
-          "pertanyaan": "Uraikan tentang 4 tahap konsep berpikir komputasional",
-          "jawabanIdeal": ""
-        },
-        {
-          "tipe": "esai",
-          "pertanyaan": "BuatlahAlgoritma sederhana untuk menyelesaikan kegiatan berbelanja di pasar dompu",
-          "jawabanIdeal": ""
-        },
-        {
-          "tipe": "esai",
-          "pertanyaan": "Anda sering dihukum oleh guru karena terlambat masuk sekolah. Dari masalah ini, buatlah Dekomposisinya. ",
-          "jawabanIdeal": ""
-        }
-      ]
-    },
-    {
-      "id": "K17927168050294tufe",
-      "mapelId": "M02",
-      "judul": "Microsoft word",
-      "durasi": "30",
-      "bobot": "10",
-      "soal": [
-        {
-          "tipe": "esai",
-          "pertanyaan": "Langkah membuka dan menyimpan di ms word",
-          "jawabanIdeal": "Fff"
-        }
-      ]
-    }
-  ],
+  "kuis": [],
   "nilaiKuis": [
     {
       "id": "NK1792717337369ivev4",
@@ -8310,6 +8261,254 @@
       "tugas": "70",
       "kuis": "80",
       "personal": "10"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2011",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "6"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2012",
+      "tugas": "80",
+      "kuis": "70",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2013",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2014",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "7"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2015",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2016",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "10"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2114",
+      "tugas": "",
+      "kuis": "50",
+      "personal": "3"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2017",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "7"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2018",
+      "tugas": "71",
+      "kuis": "50",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2019",
+      "tugas": "",
+      "kuis": "60",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2020",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "17"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2021",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2022",
+      "tugas": "",
+      "kuis": "60",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2023",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2024",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2025",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "17"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2026",
+      "tugas": "58",
+      "kuis": "60",
+      "personal": "13"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2027",
+      "tugas": "50",
+      "kuis": "20",
+      "personal": "11"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2028",
+      "tugas": "65",
+      "kuis": "50",
+      "personal": "13"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2029",
+      "tugas": "30",
+      "kuis": "60",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2030",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "13"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2031",
+      "tugas": "40",
+      "kuis": "60",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2032",
+      "tugas": "40",
+      "kuis": "60",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2033",
+      "tugas": "70",
+      "kuis": "40",
+      "personal": "17"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2034",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "17"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2035",
+      "tugas": "60",
+      "kuis": "60",
+      "personal": "3"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2037",
+      "tugas": "70",
+      "kuis": "40",
+      "personal": "18"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2038",
+      "tugas": "70",
+      "kuis": "60",
+      "personal": "20"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "1941",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "1951",
+      "tugas": "",
+      "kuis": "",
+      "personal": "0"
+    },
+    {
+      "mapelId": "M03",
+      "kelasId": "K07",
+      "siswaNis": "2010",
+      "tugas": "",
+      "kuis": "",
+      "personal": "7"
     }
   ]
 }
